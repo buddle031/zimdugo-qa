@@ -123,3 +123,9 @@
 2. **DevTools.** 제출 직후 `POST /api/v1/locker-reports`의 상태와 `data.reportId` 확인. 설정 → 제보 히스토리에서 같은 데이터를 찾는다.
 3. **Postman과 DB.** UI 주소 선택이 차단되면 격리 환경에서만 같은 형식의 합성 제보를 정상 API로 접수 가능. 화면 폼 검증은 별도로 보류. `GET /api/v1/me/locker-reports` 응답의 ID와 관리자 `/admin/locker-reports/{id}` 및 `select id, status, road_address, applied_locker_id from locker_reports where id = <합성 ID>;` 대조.
 4. **기대 결과.** 접수 200. 응답·사용자 이력·관리자 목록에서 동일 제보 확인. DB 접수 상태 `SUBMITTED`. 승인 전 공개 보관함 ID 없음.
+
+
+## TC-17 운영 웹 네이버 로그인과 복귀
+
+- **확인.** 비로그인 상태에서 제보 이력에 접근하면 홈으로 이동. 복귀 경로를 지정한 로그인에서 네이버 인증 화면 진입 확인.
+- **미검증.** 실제 로그인 후 제보 이력 복귀와 새로고침 후 세션 유지. 기존 Blocked로 종료.
