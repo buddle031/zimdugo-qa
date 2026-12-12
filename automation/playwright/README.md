@@ -103,3 +103,21 @@ npx newman@6.2.3 run cycle2-local-contracts.postman_collection.json --ignore-red
 | `cycle2-session.mjs` | 접근 만료 후 갱신·동일 계정 조회가 실패하거나 양쪽 만료 뒤에 요약이 표시되면 실패. |
 | `cycle2-browser.mjs` | A/B 응답의 지연 이벤트와 최종 검색어·목록 일치를 기록. 검색 입력 확보나 응답 관측이 차단되면 실행 출력에 표시. 지도 핀 화면 단언 미포함. |
 | Postman | 보호 API의 게스트 거부, 관리자 로그인 경로 이동, 요청 누락 오류 코드, 검색·상세 응답 계약이 다르면 실패. |
+
+## 3차 사이클 로컬 재현
+
+기존 격리 DB와 검색 설정을 유지한다. 아래 명령은 로컬 호스트의 합성 DB 기준이다.
+
+1. 2차 검색 픽스처에 [순위 대조군](../postman/cycle3-ranking-fixtures.sql)을 추가하고 로컬 백엔드 재기동 뒤 검색 색인 별칭 전환을 확인. 검색 Postman은 응답 상한, 동률 거리순, 점수 우선과 필터를 확인한다.
+2. 계정 전환용 합성 제보를 준비하고 `node cycle3-api.mjs` 실행. 숫자 경계와 DB 최신순, 합성 신고의 저장 길이를 검증한다. 스크립트가 가상 A에게 필요한 합성 제보를 추가하므로 계정 전환 검증보다 나중에 실행한다.
+3. 브라우저 만료 검증용으로 같은 백엔드를 별도 포트 18152와 분리된 Redis 논리 DB에서 실행. `jwt.access-token-expiration-seconds=10`, `jwt.refresh-token-expiration-seconds=30`, 콜백 프런트와 허용 Origin을 `http://localhost:3001`로 지정. [가상 제공자](local-oauth-provider.mjs)의 별도 로컬 복사본은 18149를 18152, 18249를 18252로 바꿔 실행하고 백엔드 OAuth URL도 18252를 사용한다.
+4. 웹을 `VITE_API_BASE_URL=http://localhost:18152`, `API_BASE_URL=http://127.0.0.1:18152`로 빌드해 3001에서 실행. `node cycle3-session-browser.mjs` 실행. 단언은 접근 만료 401 뒤 갱신 200 및 같은 상세 복구, 완전 만료 뒤 갱신 400·보호 데이터 숨김, 가상 B 재로그인과 이력 재표시다.
+
+```powershell
+npx.cmd --yes newman@6.2.3 run automation/postman/cycle3-search-ranking.postman_collection.json
+cd automation/playwright
+node cycle3-api.mjs
+node cycle3-session-browser.mjs
+```
+
+[3차 실행 증거](../../evidence/cycle3-results.json)

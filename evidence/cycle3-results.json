@@ -1,0 +1,711 @@
+{
+  "environment": "Windows, Edge 158.0.4370.61, actual isolated local application, FE 4b61282, BE bc55261, PostgreSQL and Redis plus rebuilt Elasticsearch, simulated OAuth and synthetic image URLs",
+  "observedDate": "2026-12-12",
+  "timezone": "Asia/Seoul",
+  "executor": "Codex",
+  "session": {
+    "api": "local actual web port 3001 / API 18152 / TTL 10s and 30s",
+    "trace": [
+      {
+        "path": "/api/auth/refresh",
+        "status": 200,
+        "method": "POST"
+      },
+      {
+        "path": "/api/v1/me/locker-reports",
+        "status": 200,
+        "method": "GET"
+      },
+      {
+        "path": "/api/v1/me/locker-reports/2",
+        "status": 401,
+        "method": "GET"
+      },
+      {
+        "path": "/api/auth/refresh",
+        "status": 200,
+        "method": "POST"
+      },
+      {
+        "path": "/api/v1/me/locker-reports/2",
+        "status": 200,
+        "method": "GET"
+      },
+      {
+        "path": "/api/v1/me/locker-reports/3",
+        "status": 401,
+        "method": "GET"
+      },
+      {
+        "path": "/api/auth/refresh",
+        "status": 400,
+        "method": "POST"
+      },
+      {
+        "path": "/api/auth/refresh",
+        "status": 200,
+        "method": "POST"
+      },
+      {
+        "path": "/api/v1/me/locker-reports",
+        "status": 200,
+        "method": "GET"
+      }
+    ],
+    "steps": {
+      "login": {
+        "path": "/my/reports",
+        "ownReport": true
+      },
+      "renew": {
+        "visible": true,
+        "trace": [
+          {
+            "path": "/api/v1/me/locker-reports/2",
+            "status": 401,
+            "method": "GET"
+          },
+          {
+            "path": "/api/auth/refresh",
+            "status": 200,
+            "method": "POST"
+          },
+          {
+            "path": "/api/v1/me/locker-reports/2",
+            "status": 200,
+            "method": "GET"
+          }
+        ]
+      },
+      "expired": {
+        "protectedText": false,
+        "path": "/",
+        "screen": [
+          "지도 로드 오류",
+          "지도를 불러오지 못했습니다",
+          "네트워크 상태를 확인한 뒤 다시 시도해주세요.",
+          "다시 시도",
+          "ZimDUGO",
+          "한국어",
+          "반가워요!",
+          "오늘은 어떤 보관함을 찾으시나요?",
+          "서비스 안내",
+          "로그인이 필요한 기능입니다",
+          "취소",
+          "로그인하기"
+        ],
+        "trace": [
+          {
+            "path": "/api/v1/me/locker-reports/3",
+            "status": 401,
+            "method": "GET"
+          },
+          {
+            "path": "/api/auth/refresh",
+            "status": 400,
+            "method": "POST"
+          }
+        ]
+      },
+      "relogin": {
+        "path": "/my/reports",
+        "ownReportVisible": true
+      }
+    },
+    "pass": true
+  },
+  "api": {
+    "TC-04": {
+      "caps": [
+        {
+          "keyword": "QACedar",
+          "count": 19,
+          "firstDistance": 1,
+          "lastDistance": 21
+        },
+        {
+          "keyword": "QAHazel",
+          "count": 20,
+          "firstDistance": 1,
+          "lastDistance": 22
+        },
+        {
+          "keyword": "QALinden",
+          "count": 20,
+          "firstDistance": 1,
+          "lastDistance": 22
+        }
+      ],
+      "scoreBeforeDistance": [
+        {
+          "lockerName": "QARankEdge",
+          "distanceMeters": 1111
+        },
+        {
+          "lockerName": "QARankEdge Annex",
+          "distanceMeters": 13
+        }
+      ]
+    },
+    "TC-05": {
+      "caps": [
+        {
+          "keyword": "QAMyrtle",
+          "count": 49,
+          "firstDistance": 1,
+          "lastDistance": 54
+        },
+        {
+          "keyword": "QAPoplar",
+          "count": 50,
+          "firstDistance": 1,
+          "lastDistance": 55
+        },
+        {
+          "keyword": "QASpruce",
+          "count": 50,
+          "firstDistance": 1,
+          "lastDistance": 55
+        }
+      ],
+      "scoreBeforeDistance": [
+        {
+          "lockerName": "QARankEdge",
+          "distanceMeters": 1111
+        },
+        {
+          "lockerName": "QARankEdge Annex",
+          "distanceMeters": 13
+        }
+      ],
+      "multipleOf2": 25,
+      "multipleOf6": 8
+    },
+    "TC-24": {
+      "created": 11,
+      "observations": [
+        {
+          "size": 0,
+          "http": 400
+        },
+        {
+          "size": 1,
+          "http": 200,
+          "rows": 1,
+          "newestId": 23
+        },
+        {
+          "size": 20,
+          "http": 200,
+          "rows": 20,
+          "newestId": 23
+        },
+        {
+          "size": 21,
+          "http": 400
+        },
+        {
+          "size": "default",
+          "http": 200,
+          "rows": 20,
+          "newestId": 23
+        }
+      ],
+      "dbOrder": "created_at desc, id desc"
+    },
+    "TC-32": {
+      "results": [
+        {
+          "value": "blank",
+          "http": 400,
+          "reportId": null
+        },
+        {
+          "value": 999,
+          "http": 200,
+          "reportId": 4
+        },
+        {
+          "value": 1000,
+          "http": 200,
+          "reportId": 5
+        },
+        {
+          "value": 1001,
+          "http": 400,
+          "reportId": null
+        }
+      ],
+      "storedLengths": [
+        999,
+        1000
+      ]
+    }
+  },
+  "admin": {
+    "TC-41": {
+      "changedName": "QACycleManage051dfda4 Edited",
+      "lockerId": 231,
+      "deletedHttp": 404,
+      "webAfterEdit": {
+        "mode": "locker",
+        "id": "231",
+        "visible": true,
+        "body": [
+          "지도를 불러오는 중",
+          "ZimDUGO",
+          "한국어",
+          "QACycleManage051dfda4 Edited",
+          "주소 Synthetic QA management address",
+          "가격",
+          "미제공",
+          "최근 업데이트 2026-12-12 19:13"
+        ],
+        "path": "/lockers/231"
+      },
+      "editedDb": "ACTIVE|QACycleManage051dfda4 Edited",
+      "deletedDbRows": 0,
+      "webAfterDelete": {
+        "mode": "locker",
+        "id": "231",
+        "visible": false,
+        "body": [
+          "404",
+          "페이지가 존재하지 않습니다.",
+          "This page does not exist :(",
+          "홈으로"
+        ],
+        "path": "/lockers/231"
+      },
+      "originalName": "QACycleManage051dfda4",
+      "visiblePin": false
+    },
+    "TC-45": {
+      "reportId": 4,
+      "states": {
+        "missingTranslationHttp": 400,
+        "inactive": {
+          "languages": {
+            "ko": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "en": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "ja": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "zh-CN": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "zh-TW": {
+              "visible": false,
+              "title": null,
+              "section": null
+            }
+          },
+          "dbActive": "f",
+          "web": {
+            "mode": "notice",
+            "id": "4",
+            "visible": false,
+            "body": [
+              "공지사항",
+              "선택한 공지사항을 찾을 수 없습니다."
+            ],
+            "path": "/notices/4"
+          }
+        },
+        "active": {
+          "languages": {
+            "ko": {
+              "visible": true,
+              "title": "QACycleNotice933890c761",
+              "section": "Synthetic QA notice only"
+            },
+            "en": {
+              "visible": true,
+              "title": "QACycleNotice933890c761 en",
+              "section": "QA content en"
+            },
+            "ja": {
+              "visible": true,
+              "title": "QACycleNotice933890c761 ja",
+              "section": "QA content ja"
+            },
+            "zh-CN": {
+              "visible": true,
+              "title": "QACycleNotice933890c761 zh-CN",
+              "section": "QA content zh-CN"
+            },
+            "zh-TW": {
+              "visible": true,
+              "title": "QACycleNotice933890c761 zh-TW",
+              "section": "QA content zh-TW"
+            }
+          },
+          "dbActive": "t",
+          "web": {
+            "mode": "notice",
+            "id": "4",
+            "visible": true,
+            "body": [
+              "QACycleNotice933890c761",
+              "QA notice section",
+              "Synthetic QA notice only"
+            ],
+            "path": "/notices/4"
+          }
+        },
+        "inactiveAgain": {
+          "languages": {
+            "ko": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "en": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "ja": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "zh-CN": {
+              "visible": false,
+              "title": null,
+              "section": null
+            },
+            "zh-TW": {
+              "visible": false,
+              "title": null,
+              "section": null
+            }
+          },
+          "dbActive": "f",
+          "web": {
+            "mode": "notice",
+            "id": "4",
+            "visible": false,
+            "body": [
+              "공지사항",
+              "선택한 공지사항을 찾을 수 없습니다."
+            ],
+            "path": "/notices/4"
+          }
+        }
+      },
+      "name": "QACycleNotice933890c761"
+    },
+    "TC-46": {
+      "observations": {
+        "future": {
+          "web": {
+            "mode": "maintenance",
+            "id": "0",
+            "visible": false,
+            "body": [
+              "지도 로드 오류",
+              "지도를 불러오지 못했습니다",
+              "네트워크 상태를 확인한 뒤 다시 시도해주세요.",
+              "다시 시도",
+              "ZimDUGO",
+              "한국어",
+              "위치 권한이 필요합니다",
+              "브라우저 설정에서 위치 권한을 허용한 뒤,",
+              "페이지를 새로고침해주세요.",
+              "확인"
+            ],
+            "path": "/"
+          },
+          "adminSaved": true,
+          "title": "QA Cycle 3 maintenance",
+          "startedAt": "2026-12-12T20:13:00",
+          "publicActive": true
+        },
+        "active": {
+          "web": {
+            "mode": "maintenance",
+            "id": "0",
+            "visible": false,
+            "body": [
+              "지도 로드 오류",
+              "지도를 불러오지 못했습니다",
+              "네트워크 상태를 확인한 뒤 다시 시도해주세요.",
+              "다시 시도",
+              "ZimDUGO",
+              "한국어",
+              "위치 권한이 필요합니다",
+              "브라우저 설정에서 위치 권한을 허용한 뒤,",
+              "페이지를 새로고침해주세요.",
+              "확인"
+            ],
+            "path": "/"
+          },
+          "adminSaved": true,
+          "title": "QA Cycle 3 maintenance",
+          "startedAt": "2026-12-12T19:08:00",
+          "publicActive": true
+        }
+      },
+      "disabledAfter": false,
+      "beforeActive": false
+    },
+    "TC-47": {
+      "transport": "Two independent cookie jars",
+      "storedA": 1,
+      "dashboard": 248,
+      "storedB": 1,
+      "requestsA": 3,
+      "requestsB": 1,
+      "dbTotal": 248
+    },
+    "TC-48": {
+      "dashboardVisible": true,
+      "outboxState": "PROCESSED",
+      "keyword": "qaaggre1b287715",
+      "resultCount": 0,
+      "dbCount": "1"
+    }
+  },
+  "noticeLocales": [
+    {
+      "tag": "ko",
+      "list": true,
+      "detail": true
+    },
+    {
+      "tag": "en",
+      "list": true,
+      "detail": true
+    },
+    {
+      "tag": "ja",
+      "list": true,
+      "detail": true
+    },
+    {
+      "tag": "zh-CN",
+      "list": true,
+      "detail": true
+    },
+    {
+      "tag": "zh-TW",
+      "list": true,
+      "detail": true
+    }
+  ],
+  "detail": {
+    "Zero": {
+      "id": "229",
+      "http": 200,
+      "firstImage": null,
+      "images": [],
+      "realtime": {
+        "isAvailable": false,
+        "smallAvailableCount": 0,
+        "mediumAvailableCount": 0,
+        "largeAvailableCount": 0,
+        "fetchedAt": "2026-12-12T19:13:51.543018"
+      },
+      "uiImages": [],
+      "visibleText": [
+        "운영시간 미제공",
+        "미제공"
+      ]
+    },
+    "One": {
+      "id": "228",
+      "http": 200,
+      "firstImage": "http://localhost:18253/image/blue.svg",
+      "images": [
+        "http://localhost:18253/image/blue.svg"
+      ],
+      "realtime": null,
+      "uiImages": [
+        {
+          "path": "/image/blue.svg",
+          "loaded": true
+        }
+      ],
+      "visibleText": [
+        "운영시간 미제공",
+        "미제공"
+      ]
+    },
+    "Many": {
+      "id": "230",
+      "http": 200,
+      "firstImage": "http://localhost:18253/image/red.svg",
+      "images": [
+        "http://localhost:18253/image/red.svg",
+        "http://localhost:18253/image/green.svg"
+      ],
+      "realtime": null,
+      "uiImages": [
+        {
+          "path": "/image/red.svg",
+          "loaded": true
+        },
+        {
+          "path": "/image/green.svg",
+          "loaded": true
+        }
+      ],
+      "visibleText": [
+        "운영시간 미제공",
+        "미제공"
+      ]
+    }
+  },
+  "cancel": {
+    "cancelled": {
+      "privateVisible": false,
+      "buttonAfterCancel": true,
+      "retryVisible": true
+    },
+    "simulatedPopupBlock": {
+      "browserOpenStubbed": true,
+      "fallbackPath": "/authorize",
+      "notice": [],
+      "privateVisible": false
+    }
+  },
+  "profile": {
+    "input": 1,
+    "upload": {
+      "path": "/api/v1/uploads",
+      "http": 500
+    },
+    "screen": "설정\n언어 설정\n한국어\n테마 설정\n시스템 기본값\n즐겨찾기\n제보 히스토리\n로그아웃\n공지사항\n서비스 안내\n이용약관\n개인정보처리방침\n회원탈퇴\n\n버전 1.0.0\n\n로그인이 확인되었습니다\n확인\n프로필 사진 변경에 실패했습니다. 잠시 후 다시 시도해 주세요.\n확인"
+  },
+  "withdrawal": {
+    "withdraw": 200,
+    "reportsHidden": true,
+    "newLoginScreen": true,
+    "testAccount": "D only",
+    "privateReportWasVisible": true
+  },
+  "favorites": {
+    "saved": 200,
+    "duplicate": [
+      {
+        "http": 200,
+        "db": 1,
+        "list": 1
+      },
+      {
+        "http": 200,
+        "db": 1,
+        "list": 1
+      }
+    ],
+    "rowCount": 1,
+    "deleted": 200,
+    "afterSave": 2,
+    "afterDelete": 1,
+    "dbAfterDelete": 0,
+    "listAfterDelete": 0,
+    "uiAfterDelete": 0,
+    "finalDetail": false
+  },
+  "visitors": {
+    "browser": "Edge, two distinct isolated contexts",
+    "A": {
+      "requests": 3,
+      "dbRows": 1
+    },
+    "B": {
+      "requests": 1,
+      "dbRows": 1
+    }
+  },
+  "voteUiControls": null,
+  "voteResponseLoss": {
+    "lockerId": 230,
+    "firstStatus": 200,
+    "storedBeforeRetry": "CORRECT",
+    "retryStatus": 200,
+    "rowsAfterRetry": 0,
+    "accurateVotesAfterRetry": 0,
+    "mode": "simulated caller response loss, API and DB only"
+  },
+  "offline": {
+    "events": [
+      {
+        "mode": "failure",
+        "reason": "net::ERR_INTERNET_DISCONNECTED"
+      },
+      {
+        "mode": "failure",
+        "reason": "net::ERR_INTERNET_DISCONNECTED"
+      },
+      {
+        "mode": "response",
+        "status": 200
+      }
+    ],
+    "offline": [
+      "지도 로드 오류",
+      "지도를 불러오지 못했습니다",
+      "네트워크 상태를 확인한 뒤 다시 시도해주세요.",
+      "다시 시도",
+      "ZimDUGO",
+      "한국어"
+    ],
+    "recovered": true,
+    "path": "/search"
+  },
+  "race": {
+    "Edge": {
+      "version": "158.0.4370.61",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "accountProbe": "Account probe skipped by option",
+      "search": {
+        "timeline": [
+          {
+            "event": "hold",
+            "keyword": "Orchid",
+            "status": 200
+          },
+          {
+            "event": "released",
+            "keyword": "Orchid"
+          }
+        ],
+        "error": "locator.click: Timeout 10000ms exceeded.",
+        "mapPinAssertion": "not recorded"
+      },
+      "offline": {
+        "error": "locator.click: Timeout 7000ms exceeded."
+      }
+    }
+  },
+  "newman": {
+    "version": "6.2.3",
+    "requests": {
+      "total": 10,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 20,
+      "pending": 0,
+      "failed": 0
+    }
+  }
+}

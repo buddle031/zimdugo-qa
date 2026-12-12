@@ -1,0 +1,199 @@
+{
+  "info": {
+    "name": "Zimdugo QA · local search ranking",
+    "description": "Loopback only. Use cycle2 and cycle3 search fixtures and rebuild the local index before running.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "suggest: QACedar",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.52&lng=126.96&keyword=QACedar"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(19); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "suggest: QAHazel",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.52&lng=126.96&keyword=QAHazel"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(20); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "suggest: QALinden",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.52&lng=126.96&keyword=QALinden"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(20); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "suggest: score before distance",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.52&lng=126.96&keyword=QARankEdge"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Higher-score distant locker first', () => { const [first,second]=pm.response.json().data.items; pm.expect([first.lockerName,second.lockerName]).to.eql(['QARankEdge','QARankEdge Annex']); pm.expect(first.distanceMeters).to.be.above(second.distanceMeters); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "search: QAMyrtle",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QAMyrtle"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(49); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "search: QAPoplar",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QAPoplar"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(50); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "search: QASpruce",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QASpruce"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Result cap and distance order', () => { const d=pm.response.json().data; pm.expect(d.count).to.eql(50); const meters=d.items.map(x=>x.distanceMeters); pm.expect(meters).to.eql([...meters].sort((a,b)=>a-b)); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "search: score before distance",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QARankEdge"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Higher-score distant locker first', () => { const [first,second]=pm.response.json().data.items; pm.expect([first.lockerName,second.lockerName]).to.eql(['QARankEdge','QARankEdge Annex']); pm.expect(first.distanceMeters).to.be.above(second.distanceMeters); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Single filter",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QASpruce&sizeTypes=SMALL"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Filtered fixture count', () => pm.expect(pm.response.json().data.count).to.eql(25));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Combined filters",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.52&lng=126.96&keyword=QASpruce&sizeTypes=SMALL&indoorOutdoorTypes=INDOOR&lockerTypes=SUBWAY_STATION"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Filtered fixture count', () => pm.expect(pm.response.json().data.count).to.eql(8));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
