@@ -1,0 +1,11 @@
+node_modules/
+test-results/
+playwright-report/
+~$*.xlsx
+.env
+.env.*
+!.env.example
+*.har
+*.pem
+*.key
+*.pfx
