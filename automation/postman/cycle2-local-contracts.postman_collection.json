@@ -1,0 +1,118 @@
+{
+  "info": {
+    "name": "Zimdugo QA · local auth and input contracts",
+    "description": "Fixed loopback target. Use Newman --ignore-redirects so the admin guard response can be asserted.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Protected account summary without login",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/me/summary"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Protected favorites without login",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/me/favorite-lockers"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Protected report history without login",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/me/locker-reports"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Refresh without a session",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:18149/api/auth/refresh"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400 with missing refresh code', () => { pm.response.to.have.status(400); pm.expect(pm.response.json().code).to.eql('AUTH-400-1'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin route requires separate admin login",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/admin/locker-reports"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 302', () => pm.response.to.have.status(302));",
+              "pm.test('Redirect target is the admin login', () => pm.expect(pm.response.headers.get('Location')).to.match(/\\/admin\\/login$/));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search without keyword",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

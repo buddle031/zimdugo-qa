@@ -1,0 +1,228 @@
+{
+  "info": {
+    "name": "짐두고 QA · 검색 경계와 보관함 상세",
+    "description": "운영과 분리된 127.0.0.1:18149 전용. 가상 데이터는 격리 DB에 준비하며, 상세 검증은 공개 ID 1과 초안 ID 2를 사용한다.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "TC-03 — keyword omitted",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-03 — whitespace",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=%20"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-03 — 99 characters",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-03 — 100 characters",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-03 — 101 characters",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search — no matching fixture",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=qa_no_match_8149"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const resultBody = pm.response.json().data;",
+              "pm.test(\"The result is empty\", () => {",
+              "  pm.expect(resultBody.count).to.eql(0);",
+              "  pm.expect(resultBody.items).to.eql([]);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search — public fixture indexed",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=QA%20Orchid%20Locker"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const publicResult = pm.response.json().data;",
+              "pm.test(\"Only the public fixture matches\", () => {",
+              "  pm.expect(publicResult.count).to.eql(1);",
+              "  pm.expect(publicResult.items.map(item => item.lockerId)).to.eql([1]);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search — draft fixture hidden",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=QA%20Violet%20Locker"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const draftResult = pm.response.json().data;",
+              "pm.test(\"The draft fixture does not appear\", () => {",
+              "  pm.expect(draftResult.count).to.eql(0);",
+              "  pm.expect(draftResult.items).to.eql([]);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Detail — public fixture matches DB",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/1?lat=37.55&lng=126.97"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const detail = pm.response.json().data;",
+              "pm.test(\"The public fixture identity matches\", () => {",
+              "  pm.expect(detail.lockerId).to.eql(1);",
+              "  pm.expect(detail.lockerName ?? detail.name).to.eql(\"QA Orchid Locker\");",
+              "  pm.expect(detail.roadAddress).to.eql(\"QA Fixture Address 1\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Detail — draft fixture hidden",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/2?lat=37.55&lng=126.97"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Detail — absent fixture",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:18149/api/v1/lockers/999999999?lat=37.55&lng=126.97"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
