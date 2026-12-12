@@ -1,0 +1,1493 @@
+{
+  "QACedar": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 6,
+        "type": "LOCKER",
+        "name": "QACedar 001"
+      },
+      {
+        "meters": 2,
+        "id": 7,
+        "type": "LOCKER",
+        "name": "QACedar 002"
+      },
+      {
+        "meters": 3,
+        "id": 8,
+        "type": "LOCKER",
+        "name": "QACedar 003"
+      },
+      {
+        "meters": 4,
+        "id": 9,
+        "type": "LOCKER",
+        "name": "QACedar 004"
+      },
+      {
+        "meters": 5,
+        "id": 10,
+        "type": "LOCKER",
+        "name": "QACedar 005"
+      },
+      {
+        "meters": 6,
+        "id": 11,
+        "type": "LOCKER",
+        "name": "QACedar 006"
+      },
+      {
+        "meters": 7,
+        "id": 12,
+        "type": "LOCKER",
+        "name": "QACedar 007"
+      },
+      {
+        "meters": 8,
+        "id": 13,
+        "type": "LOCKER",
+        "name": "QACedar 008"
+      },
+      {
+        "meters": 10,
+        "id": 14,
+        "type": "LOCKER",
+        "name": "QACedar 009"
+      },
+      {
+        "meters": 11,
+        "id": 15,
+        "type": "LOCKER",
+        "name": "QACedar 010"
+      },
+      {
+        "meters": 12,
+        "id": 16,
+        "type": "LOCKER",
+        "name": "QACedar 011"
+      },
+      {
+        "meters": 13,
+        "id": 17,
+        "type": "LOCKER",
+        "name": "QACedar 012"
+      },
+      {
+        "meters": 14,
+        "id": 18,
+        "type": "LOCKER",
+        "name": "QACedar 013"
+      },
+      {
+        "meters": 15,
+        "id": 19,
+        "type": "LOCKER",
+        "name": "QACedar 014"
+      },
+      {
+        "meters": 16,
+        "id": 20,
+        "type": "LOCKER",
+        "name": "QACedar 015"
+      },
+      {
+        "meters": 17,
+        "id": 21,
+        "type": "LOCKER",
+        "name": "QACedar 016"
+      },
+      {
+        "meters": 18,
+        "id": 22,
+        "type": "LOCKER",
+        "name": "QACedar 017"
+      },
+      {
+        "meters": 20,
+        "id": 23,
+        "type": "LOCKER",
+        "name": "QACedar 018"
+      },
+      {
+        "meters": 21,
+        "id": 24,
+        "type": "LOCKER",
+        "name": "QACedar 019"
+      }
+    ],
+    "count": 19,
+    "kind": "suggest"
+  },
+  "QAHazel": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 25,
+        "type": "LOCKER",
+        "name": "QAHazel 001"
+      },
+      {
+        "meters": 2,
+        "id": 26,
+        "type": "LOCKER",
+        "name": "QAHazel 002"
+      },
+      {
+        "meters": 3,
+        "id": 27,
+        "type": "LOCKER",
+        "name": "QAHazel 003"
+      },
+      {
+        "meters": 4,
+        "id": 28,
+        "type": "LOCKER",
+        "name": "QAHazel 004"
+      },
+      {
+        "meters": 5,
+        "id": 29,
+        "type": "LOCKER",
+        "name": "QAHazel 005"
+      },
+      {
+        "meters": 6,
+        "id": 30,
+        "type": "LOCKER",
+        "name": "QAHazel 006"
+      },
+      {
+        "meters": 7,
+        "id": 31,
+        "type": "LOCKER",
+        "name": "QAHazel 007"
+      },
+      {
+        "meters": 8,
+        "id": 32,
+        "type": "LOCKER",
+        "name": "QAHazel 008"
+      },
+      {
+        "meters": 10,
+        "id": 33,
+        "type": "LOCKER",
+        "name": "QAHazel 009"
+      },
+      {
+        "meters": 11,
+        "id": 34,
+        "type": "LOCKER",
+        "name": "QAHazel 010"
+      },
+      {
+        "meters": 12,
+        "id": 35,
+        "type": "LOCKER",
+        "name": "QAHazel 011"
+      },
+      {
+        "meters": 13,
+        "id": 36,
+        "type": "LOCKER",
+        "name": "QAHazel 012"
+      },
+      {
+        "meters": 14,
+        "id": 37,
+        "type": "LOCKER",
+        "name": "QAHazel 013"
+      },
+      {
+        "meters": 15,
+        "id": 38,
+        "type": "LOCKER",
+        "name": "QAHazel 014"
+      },
+      {
+        "meters": 16,
+        "id": 39,
+        "type": "LOCKER",
+        "name": "QAHazel 015"
+      },
+      {
+        "meters": 17,
+        "id": 40,
+        "type": "LOCKER",
+        "name": "QAHazel 016"
+      },
+      {
+        "meters": 18,
+        "id": 41,
+        "type": "LOCKER",
+        "name": "QAHazel 017"
+      },
+      {
+        "meters": 20,
+        "id": 42,
+        "type": "LOCKER",
+        "name": "QAHazel 018"
+      },
+      {
+        "meters": 21,
+        "id": 43,
+        "type": "LOCKER",
+        "name": "QAHazel 019"
+      },
+      {
+        "meters": 22,
+        "id": 44,
+        "type": "LOCKER",
+        "name": "QAHazel 020"
+      }
+    ],
+    "count": 20,
+    "kind": "suggest"
+  },
+  "QALinden": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 45,
+        "type": "LOCKER",
+        "name": "QALinden 001"
+      },
+      {
+        "meters": 2,
+        "id": 46,
+        "type": "LOCKER",
+        "name": "QALinden 002"
+      },
+      {
+        "meters": 3,
+        "id": 47,
+        "type": "LOCKER",
+        "name": "QALinden 003"
+      },
+      {
+        "meters": 4,
+        "id": 48,
+        "type": "LOCKER",
+        "name": "QALinden 004"
+      },
+      {
+        "meters": 5,
+        "id": 49,
+        "type": "LOCKER",
+        "name": "QALinden 005"
+      },
+      {
+        "meters": 6,
+        "id": 50,
+        "type": "LOCKER",
+        "name": "QALinden 006"
+      },
+      {
+        "meters": 7,
+        "id": 51,
+        "type": "LOCKER",
+        "name": "QALinden 007"
+      },
+      {
+        "meters": 8,
+        "id": 52,
+        "type": "LOCKER",
+        "name": "QALinden 008"
+      },
+      {
+        "meters": 10,
+        "id": 53,
+        "type": "LOCKER",
+        "name": "QALinden 009"
+      },
+      {
+        "meters": 11,
+        "id": 54,
+        "type": "LOCKER",
+        "name": "QALinden 010"
+      },
+      {
+        "meters": 12,
+        "id": 55,
+        "type": "LOCKER",
+        "name": "QALinden 011"
+      },
+      {
+        "meters": 13,
+        "id": 56,
+        "type": "LOCKER",
+        "name": "QALinden 012"
+      },
+      {
+        "meters": 14,
+        "id": 57,
+        "type": "LOCKER",
+        "name": "QALinden 013"
+      },
+      {
+        "meters": 15,
+        "id": 58,
+        "type": "LOCKER",
+        "name": "QALinden 014"
+      },
+      {
+        "meters": 16,
+        "id": 59,
+        "type": "LOCKER",
+        "name": "QALinden 015"
+      },
+      {
+        "meters": 17,
+        "id": 60,
+        "type": "LOCKER",
+        "name": "QALinden 016"
+      },
+      {
+        "meters": 18,
+        "id": 61,
+        "type": "LOCKER",
+        "name": "QALinden 017"
+      },
+      {
+        "meters": 20,
+        "id": 62,
+        "type": "LOCKER",
+        "name": "QALinden 018"
+      },
+      {
+        "meters": 21,
+        "id": 63,
+        "type": "LOCKER",
+        "name": "QALinden 019"
+      },
+      {
+        "meters": 22,
+        "id": 64,
+        "type": "LOCKER",
+        "name": "QALinden 020"
+      }
+    ],
+    "count": 20,
+    "kind": "suggest"
+  },
+  "QAMyrtle": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 66,
+        "type": "LOCKER",
+        "name": "QAMyrtle 001"
+      },
+      {
+        "meters": 2,
+        "id": 67,
+        "type": "LOCKER",
+        "name": "QAMyrtle 002"
+      },
+      {
+        "meters": 3,
+        "id": 68,
+        "type": "LOCKER",
+        "name": "QAMyrtle 003"
+      },
+      {
+        "meters": 4,
+        "id": 69,
+        "type": "LOCKER",
+        "name": "QAMyrtle 004"
+      },
+      {
+        "meters": 5,
+        "id": 70,
+        "type": "LOCKER",
+        "name": "QAMyrtle 005"
+      },
+      {
+        "meters": 6,
+        "id": 71,
+        "type": "LOCKER",
+        "name": "QAMyrtle 006"
+      },
+      {
+        "meters": 7,
+        "id": 72,
+        "type": "LOCKER",
+        "name": "QAMyrtle 007"
+      },
+      {
+        "meters": 8,
+        "id": 73,
+        "type": "LOCKER",
+        "name": "QAMyrtle 008"
+      },
+      {
+        "meters": 10,
+        "id": 74,
+        "type": "LOCKER",
+        "name": "QAMyrtle 009"
+      },
+      {
+        "meters": 11,
+        "id": 75,
+        "type": "LOCKER",
+        "name": "QAMyrtle 010"
+      },
+      {
+        "meters": 12,
+        "id": 76,
+        "type": "LOCKER",
+        "name": "QAMyrtle 011"
+      },
+      {
+        "meters": 13,
+        "id": 77,
+        "type": "LOCKER",
+        "name": "QAMyrtle 012"
+      },
+      {
+        "meters": 14,
+        "id": 78,
+        "type": "LOCKER",
+        "name": "QAMyrtle 013"
+      },
+      {
+        "meters": 15,
+        "id": 79,
+        "type": "LOCKER",
+        "name": "QAMyrtle 014"
+      },
+      {
+        "meters": 16,
+        "id": 80,
+        "type": "LOCKER",
+        "name": "QAMyrtle 015"
+      },
+      {
+        "meters": 17,
+        "id": 81,
+        "type": "LOCKER",
+        "name": "QAMyrtle 016"
+      },
+      {
+        "meters": 18,
+        "id": 82,
+        "type": "LOCKER",
+        "name": "QAMyrtle 017"
+      },
+      {
+        "meters": 20,
+        "id": 83,
+        "type": "LOCKER",
+        "name": "QAMyrtle 018"
+      },
+      {
+        "meters": 21,
+        "id": 84,
+        "type": "LOCKER",
+        "name": "QAMyrtle 019"
+      },
+      {
+        "meters": 22,
+        "id": 85,
+        "type": "LOCKER",
+        "name": "QAMyrtle 020"
+      },
+      {
+        "meters": 23,
+        "id": 86,
+        "type": "LOCKER",
+        "name": "QAMyrtle 021"
+      },
+      {
+        "meters": 24,
+        "id": 87,
+        "type": "LOCKER",
+        "name": "QAMyrtle 022"
+      },
+      {
+        "meters": 25,
+        "id": 88,
+        "type": "LOCKER",
+        "name": "QAMyrtle 023"
+      },
+      {
+        "meters": 26,
+        "id": 89,
+        "type": "LOCKER",
+        "name": "QAMyrtle 024"
+      },
+      {
+        "meters": 27,
+        "id": 90,
+        "type": "LOCKER",
+        "name": "QAMyrtle 025"
+      },
+      {
+        "meters": 28,
+        "id": 91,
+        "type": "LOCKER",
+        "name": "QAMyrtle 026"
+      },
+      {
+        "meters": 30,
+        "id": 92,
+        "type": "LOCKER",
+        "name": "QAMyrtle 027"
+      },
+      {
+        "meters": 31,
+        "id": 93,
+        "type": "LOCKER",
+        "name": "QAMyrtle 028"
+      },
+      {
+        "meters": 32,
+        "id": 94,
+        "type": "LOCKER",
+        "name": "QAMyrtle 029"
+      },
+      {
+        "meters": 33,
+        "id": 95,
+        "type": "LOCKER",
+        "name": "QAMyrtle 030"
+      },
+      {
+        "meters": 34,
+        "id": 96,
+        "type": "LOCKER",
+        "name": "QAMyrtle 031"
+      },
+      {
+        "meters": 35,
+        "id": 97,
+        "type": "LOCKER",
+        "name": "QAMyrtle 032"
+      },
+      {
+        "meters": 36,
+        "id": 98,
+        "type": "LOCKER",
+        "name": "QAMyrtle 033"
+      },
+      {
+        "meters": 37,
+        "id": 99,
+        "type": "LOCKER",
+        "name": "QAMyrtle 034"
+      },
+      {
+        "meters": 38,
+        "id": 100,
+        "type": "LOCKER",
+        "name": "QAMyrtle 035"
+      },
+      {
+        "meters": 40,
+        "id": 101,
+        "type": "LOCKER",
+        "name": "QAMyrtle 036"
+      },
+      {
+        "meters": 41,
+        "id": 102,
+        "type": "LOCKER",
+        "name": "QAMyrtle 037"
+      },
+      {
+        "meters": 42,
+        "id": 103,
+        "type": "LOCKER",
+        "name": "QAMyrtle 038"
+      },
+      {
+        "meters": 43,
+        "id": 104,
+        "type": "LOCKER",
+        "name": "QAMyrtle 039"
+      },
+      {
+        "meters": 44,
+        "id": 105,
+        "type": "LOCKER",
+        "name": "QAMyrtle 040"
+      },
+      {
+        "meters": 45,
+        "id": 106,
+        "type": "LOCKER",
+        "name": "QAMyrtle 041"
+      },
+      {
+        "meters": 46,
+        "id": 107,
+        "type": "LOCKER",
+        "name": "QAMyrtle 042"
+      },
+      {
+        "meters": 47,
+        "id": 108,
+        "type": "LOCKER",
+        "name": "QAMyrtle 043"
+      },
+      {
+        "meters": 48,
+        "id": 109,
+        "type": "LOCKER",
+        "name": "QAMyrtle 044"
+      },
+      {
+        "meters": 50,
+        "id": 110,
+        "type": "LOCKER",
+        "name": "QAMyrtle 045"
+      },
+      {
+        "meters": 51,
+        "id": 111,
+        "type": "LOCKER",
+        "name": "QAMyrtle 046"
+      },
+      {
+        "meters": 52,
+        "id": 112,
+        "type": "LOCKER",
+        "name": "QAMyrtle 047"
+      },
+      {
+        "meters": 53,
+        "id": 113,
+        "type": "LOCKER",
+        "name": "QAMyrtle 048"
+      },
+      {
+        "meters": 54,
+        "id": 114,
+        "type": "LOCKER",
+        "name": "QAMyrtle 049"
+      }
+    ],
+    "count": 49,
+    "kind": "search"
+  },
+  "QAPoplar": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 115,
+        "type": "LOCKER",
+        "name": "QAPoplar 001"
+      },
+      {
+        "meters": 2,
+        "id": 116,
+        "type": "LOCKER",
+        "name": "QAPoplar 002"
+      },
+      {
+        "meters": 3,
+        "id": 117,
+        "type": "LOCKER",
+        "name": "QAPoplar 003"
+      },
+      {
+        "meters": 4,
+        "id": 118,
+        "type": "LOCKER",
+        "name": "QAPoplar 004"
+      },
+      {
+        "meters": 5,
+        "id": 119,
+        "type": "LOCKER",
+        "name": "QAPoplar 005"
+      },
+      {
+        "meters": 6,
+        "id": 120,
+        "type": "LOCKER",
+        "name": "QAPoplar 006"
+      },
+      {
+        "meters": 7,
+        "id": 121,
+        "type": "LOCKER",
+        "name": "QAPoplar 007"
+      },
+      {
+        "meters": 8,
+        "id": 122,
+        "type": "LOCKER",
+        "name": "QAPoplar 008"
+      },
+      {
+        "meters": 10,
+        "id": 123,
+        "type": "LOCKER",
+        "name": "QAPoplar 009"
+      },
+      {
+        "meters": 11,
+        "id": 124,
+        "type": "LOCKER",
+        "name": "QAPoplar 010"
+      },
+      {
+        "meters": 12,
+        "id": 125,
+        "type": "LOCKER",
+        "name": "QAPoplar 011"
+      },
+      {
+        "meters": 13,
+        "id": 126,
+        "type": "LOCKER",
+        "name": "QAPoplar 012"
+      },
+      {
+        "meters": 14,
+        "id": 127,
+        "type": "LOCKER",
+        "name": "QAPoplar 013"
+      },
+      {
+        "meters": 15,
+        "id": 128,
+        "type": "LOCKER",
+        "name": "QAPoplar 014"
+      },
+      {
+        "meters": 16,
+        "id": 129,
+        "type": "LOCKER",
+        "name": "QAPoplar 015"
+      },
+      {
+        "meters": 17,
+        "id": 130,
+        "type": "LOCKER",
+        "name": "QAPoplar 016"
+      },
+      {
+        "meters": 18,
+        "id": 131,
+        "type": "LOCKER",
+        "name": "QAPoplar 017"
+      },
+      {
+        "meters": 20,
+        "id": 132,
+        "type": "LOCKER",
+        "name": "QAPoplar 018"
+      },
+      {
+        "meters": 21,
+        "id": 133,
+        "type": "LOCKER",
+        "name": "QAPoplar 019"
+      },
+      {
+        "meters": 22,
+        "id": 134,
+        "type": "LOCKER",
+        "name": "QAPoplar 020"
+      },
+      {
+        "meters": 23,
+        "id": 135,
+        "type": "LOCKER",
+        "name": "QAPoplar 021"
+      },
+      {
+        "meters": 24,
+        "id": 136,
+        "type": "LOCKER",
+        "name": "QAPoplar 022"
+      },
+      {
+        "meters": 25,
+        "id": 137,
+        "type": "LOCKER",
+        "name": "QAPoplar 023"
+      },
+      {
+        "meters": 26,
+        "id": 138,
+        "type": "LOCKER",
+        "name": "QAPoplar 024"
+      },
+      {
+        "meters": 27,
+        "id": 139,
+        "type": "LOCKER",
+        "name": "QAPoplar 025"
+      },
+      {
+        "meters": 28,
+        "id": 140,
+        "type": "LOCKER",
+        "name": "QAPoplar 026"
+      },
+      {
+        "meters": 30,
+        "id": 141,
+        "type": "LOCKER",
+        "name": "QAPoplar 027"
+      },
+      {
+        "meters": 31,
+        "id": 142,
+        "type": "LOCKER",
+        "name": "QAPoplar 028"
+      },
+      {
+        "meters": 32,
+        "id": 143,
+        "type": "LOCKER",
+        "name": "QAPoplar 029"
+      },
+      {
+        "meters": 33,
+        "id": 144,
+        "type": "LOCKER",
+        "name": "QAPoplar 030"
+      },
+      {
+        "meters": 34,
+        "id": 145,
+        "type": "LOCKER",
+        "name": "QAPoplar 031"
+      },
+      {
+        "meters": 35,
+        "id": 146,
+        "type": "LOCKER",
+        "name": "QAPoplar 032"
+      },
+      {
+        "meters": 36,
+        "id": 147,
+        "type": "LOCKER",
+        "name": "QAPoplar 033"
+      },
+      {
+        "meters": 37,
+        "id": 148,
+        "type": "LOCKER",
+        "name": "QAPoplar 034"
+      },
+      {
+        "meters": 38,
+        "id": 149,
+        "type": "LOCKER",
+        "name": "QAPoplar 035"
+      },
+      {
+        "meters": 40,
+        "id": 150,
+        "type": "LOCKER",
+        "name": "QAPoplar 036"
+      },
+      {
+        "meters": 41,
+        "id": 151,
+        "type": "LOCKER",
+        "name": "QAPoplar 037"
+      },
+      {
+        "meters": 42,
+        "id": 152,
+        "type": "LOCKER",
+        "name": "QAPoplar 038"
+      },
+      {
+        "meters": 43,
+        "id": 153,
+        "type": "LOCKER",
+        "name": "QAPoplar 039"
+      },
+      {
+        "meters": 44,
+        "id": 154,
+        "type": "LOCKER",
+        "name": "QAPoplar 040"
+      },
+      {
+        "meters": 45,
+        "id": 155,
+        "type": "LOCKER",
+        "name": "QAPoplar 041"
+      },
+      {
+        "meters": 46,
+        "id": 156,
+        "type": "LOCKER",
+        "name": "QAPoplar 042"
+      },
+      {
+        "meters": 47,
+        "id": 157,
+        "type": "LOCKER",
+        "name": "QAPoplar 043"
+      },
+      {
+        "meters": 48,
+        "id": 158,
+        "type": "LOCKER",
+        "name": "QAPoplar 044"
+      },
+      {
+        "meters": 50,
+        "id": 159,
+        "type": "LOCKER",
+        "name": "QAPoplar 045"
+      },
+      {
+        "meters": 51,
+        "id": 160,
+        "type": "LOCKER",
+        "name": "QAPoplar 046"
+      },
+      {
+        "meters": 52,
+        "id": 161,
+        "type": "LOCKER",
+        "name": "QAPoplar 047"
+      },
+      {
+        "meters": 53,
+        "id": 162,
+        "type": "LOCKER",
+        "name": "QAPoplar 048"
+      },
+      {
+        "meters": 54,
+        "id": 163,
+        "type": "LOCKER",
+        "name": "QAPoplar 049"
+      },
+      {
+        "meters": 55,
+        "id": 164,
+        "type": "LOCKER",
+        "name": "QAPoplar 050"
+      }
+    ],
+    "count": 50,
+    "kind": "search"
+  },
+  "QASpruce": {
+    "items": [
+      {
+        "meters": 1,
+        "id": 165,
+        "type": "LOCKER",
+        "name": "QASpruce 001"
+      },
+      {
+        "meters": 2,
+        "id": 166,
+        "type": "LOCKER",
+        "name": "QASpruce 002"
+      },
+      {
+        "meters": 3,
+        "id": 167,
+        "type": "LOCKER",
+        "name": "QASpruce 003"
+      },
+      {
+        "meters": 4,
+        "id": 168,
+        "type": "LOCKER",
+        "name": "QASpruce 004"
+      },
+      {
+        "meters": 5,
+        "id": 169,
+        "type": "LOCKER",
+        "name": "QASpruce 005"
+      },
+      {
+        "meters": 6,
+        "id": 170,
+        "type": "LOCKER",
+        "name": "QASpruce 006"
+      },
+      {
+        "meters": 7,
+        "id": 171,
+        "type": "LOCKER",
+        "name": "QASpruce 007"
+      },
+      {
+        "meters": 8,
+        "id": 172,
+        "type": "LOCKER",
+        "name": "QASpruce 008"
+      },
+      {
+        "meters": 10,
+        "id": 173,
+        "type": "LOCKER",
+        "name": "QASpruce 009"
+      },
+      {
+        "meters": 11,
+        "id": 174,
+        "type": "LOCKER",
+        "name": "QASpruce 010"
+      },
+      {
+        "meters": 12,
+        "id": 175,
+        "type": "LOCKER",
+        "name": "QASpruce 011"
+      },
+      {
+        "meters": 13,
+        "id": 176,
+        "type": "LOCKER",
+        "name": "QASpruce 012"
+      },
+      {
+        "meters": 14,
+        "id": 177,
+        "type": "LOCKER",
+        "name": "QASpruce 013"
+      },
+      {
+        "meters": 15,
+        "id": 178,
+        "type": "LOCKER",
+        "name": "QASpruce 014"
+      },
+      {
+        "meters": 16,
+        "id": 179,
+        "type": "LOCKER",
+        "name": "QASpruce 015"
+      },
+      {
+        "meters": 17,
+        "id": 180,
+        "type": "LOCKER",
+        "name": "QASpruce 016"
+      },
+      {
+        "meters": 18,
+        "id": 181,
+        "type": "LOCKER",
+        "name": "QASpruce 017"
+      },
+      {
+        "meters": 20,
+        "id": 182,
+        "type": "LOCKER",
+        "name": "QASpruce 018"
+      },
+      {
+        "meters": 21,
+        "id": 183,
+        "type": "LOCKER",
+        "name": "QASpruce 019"
+      },
+      {
+        "meters": 22,
+        "id": 184,
+        "type": "LOCKER",
+        "name": "QASpruce 020"
+      },
+      {
+        "meters": 23,
+        "id": 185,
+        "type": "LOCKER",
+        "name": "QASpruce 021"
+      },
+      {
+        "meters": 24,
+        "id": 186,
+        "type": "LOCKER",
+        "name": "QASpruce 022"
+      },
+      {
+        "meters": 25,
+        "id": 187,
+        "type": "LOCKER",
+        "name": "QASpruce 023"
+      },
+      {
+        "meters": 26,
+        "id": 188,
+        "type": "LOCKER",
+        "name": "QASpruce 024"
+      },
+      {
+        "meters": 27,
+        "id": 189,
+        "type": "LOCKER",
+        "name": "QASpruce 025"
+      },
+      {
+        "meters": 28,
+        "id": 190,
+        "type": "LOCKER",
+        "name": "QASpruce 026"
+      },
+      {
+        "meters": 30,
+        "id": 191,
+        "type": "LOCKER",
+        "name": "QASpruce 027"
+      },
+      {
+        "meters": 31,
+        "id": 192,
+        "type": "LOCKER",
+        "name": "QASpruce 028"
+      },
+      {
+        "meters": 32,
+        "id": 193,
+        "type": "LOCKER",
+        "name": "QASpruce 029"
+      },
+      {
+        "meters": 33,
+        "id": 194,
+        "type": "LOCKER",
+        "name": "QASpruce 030"
+      },
+      {
+        "meters": 34,
+        "id": 195,
+        "type": "LOCKER",
+        "name": "QASpruce 031"
+      },
+      {
+        "meters": 35,
+        "id": 196,
+        "type": "LOCKER",
+        "name": "QASpruce 032"
+      },
+      {
+        "meters": 36,
+        "id": 197,
+        "type": "LOCKER",
+        "name": "QASpruce 033"
+      },
+      {
+        "meters": 37,
+        "id": 198,
+        "type": "LOCKER",
+        "name": "QASpruce 034"
+      },
+      {
+        "meters": 38,
+        "id": 199,
+        "type": "LOCKER",
+        "name": "QASpruce 035"
+      },
+      {
+        "meters": 40,
+        "id": 200,
+        "type": "LOCKER",
+        "name": "QASpruce 036"
+      },
+      {
+        "meters": 41,
+        "id": 201,
+        "type": "LOCKER",
+        "name": "QASpruce 037"
+      },
+      {
+        "meters": 42,
+        "id": 202,
+        "type": "LOCKER",
+        "name": "QASpruce 038"
+      },
+      {
+        "meters": 43,
+        "id": 203,
+        "type": "LOCKER",
+        "name": "QASpruce 039"
+      },
+      {
+        "meters": 44,
+        "id": 204,
+        "type": "LOCKER",
+        "name": "QASpruce 040"
+      },
+      {
+        "meters": 45,
+        "id": 205,
+        "type": "LOCKER",
+        "name": "QASpruce 041"
+      },
+      {
+        "meters": 46,
+        "id": 206,
+        "type": "LOCKER",
+        "name": "QASpruce 042"
+      },
+      {
+        "meters": 47,
+        "id": 207,
+        "type": "LOCKER",
+        "name": "QASpruce 043"
+      },
+      {
+        "meters": 48,
+        "id": 208,
+        "type": "LOCKER",
+        "name": "QASpruce 044"
+      },
+      {
+        "meters": 50,
+        "id": 209,
+        "type": "LOCKER",
+        "name": "QASpruce 045"
+      },
+      {
+        "meters": 51,
+        "id": 210,
+        "type": "LOCKER",
+        "name": "QASpruce 046"
+      },
+      {
+        "meters": 52,
+        "id": 211,
+        "type": "LOCKER",
+        "name": "QASpruce 047"
+      },
+      {
+        "meters": 53,
+        "id": 212,
+        "type": "LOCKER",
+        "name": "QASpruce 048"
+      },
+      {
+        "meters": 54,
+        "id": 213,
+        "type": "LOCKER",
+        "name": "QASpruce 049"
+      },
+      {
+        "meters": 55,
+        "id": 214,
+        "type": "LOCKER",
+        "name": "QASpruce 050"
+      }
+    ],
+    "count": 50,
+    "kind": "search"
+  },
+  "Zoom13": {
+    "clusterCounts": [
+      30
+    ],
+    "count": 1,
+    "types": [
+      "CLUSTER=1"
+    ]
+  },
+  "Zoom14": {
+    "clusterCounts": [
+      30
+    ],
+    "count": 1,
+    "types": [
+      "CLUSTER=1"
+    ]
+  },
+  "Zoom15": {
+    "clusterCounts": [],
+    "count": 30,
+    "types": [
+      "LOCKER=30"
+    ]
+  },
+  "Zoom16": {
+    "clusterCounts": [],
+    "count": 30,
+    "types": [
+      "LOCKER=30"
+    ]
+  },
+  "sizeTypes=SMALL": {
+    "items": [
+      {
+        "type": "ETC",
+        "id": 166,
+        "name": "QASpruce 002"
+      },
+      {
+        "type": "ETC",
+        "id": 168,
+        "name": "QASpruce 004"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 170,
+        "name": "QASpruce 006"
+      },
+      {
+        "type": "ETC",
+        "id": 172,
+        "name": "QASpruce 008"
+      },
+      {
+        "type": "ETC",
+        "id": 174,
+        "name": "QASpruce 010"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 176,
+        "name": "QASpruce 012"
+      },
+      {
+        "type": "ETC",
+        "id": 178,
+        "name": "QASpruce 014"
+      },
+      {
+        "type": "ETC",
+        "id": 180,
+        "name": "QASpruce 016"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 182,
+        "name": "QASpruce 018"
+      },
+      {
+        "type": "ETC",
+        "id": 184,
+        "name": "QASpruce 020"
+      },
+      {
+        "type": "ETC",
+        "id": 186,
+        "name": "QASpruce 022"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 188,
+        "name": "QASpruce 024"
+      },
+      {
+        "type": "ETC",
+        "id": 190,
+        "name": "QASpruce 026"
+      },
+      {
+        "type": "ETC",
+        "id": 192,
+        "name": "QASpruce 028"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 194,
+        "name": "QASpruce 030"
+      },
+      {
+        "type": "ETC",
+        "id": 196,
+        "name": "QASpruce 032"
+      },
+      {
+        "type": "ETC",
+        "id": 198,
+        "name": "QASpruce 034"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 200,
+        "name": "QASpruce 036"
+      },
+      {
+        "type": "ETC",
+        "id": 202,
+        "name": "QASpruce 038"
+      },
+      {
+        "type": "ETC",
+        "id": 204,
+        "name": "QASpruce 040"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 206,
+        "name": "QASpruce 042"
+      },
+      {
+        "type": "ETC",
+        "id": 208,
+        "name": "QASpruce 044"
+      },
+      {
+        "type": "ETC",
+        "id": 210,
+        "name": "QASpruce 046"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 212,
+        "name": "QASpruce 048"
+      },
+      {
+        "type": "ETC",
+        "id": 214,
+        "name": "QASpruce 050"
+      }
+    ],
+    "count": 25
+  },
+  "sizeTypes=SMALL&indoorOutdoorTypes=INDOOR&lockerTypes=SUBWAY_STATION": {
+    "items": [
+      {
+        "type": "SUBWAY_STATION",
+        "id": 170,
+        "name": "QASpruce 006"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 176,
+        "name": "QASpruce 012"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 182,
+        "name": "QASpruce 018"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 188,
+        "name": "QASpruce 024"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 194,
+        "name": "QASpruce 030"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 200,
+        "name": "QASpruce 036"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 206,
+        "name": "QASpruce 042"
+      },
+      {
+        "type": "SUBWAY_STATION",
+        "id": 212,
+        "name": "QASpruce 048"
+      }
+    ],
+    "count": 8
+  }
+}

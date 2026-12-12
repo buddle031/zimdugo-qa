@@ -1,0 +1,32 @@
+{
+  "TC-31": {
+    "before": "1|PENDING",
+    "id": 2,
+    "adminList": true,
+    "after": "1|RESOLVED"
+  },
+  "TC-39": {
+    "missing": "TRADITIONAL_CHINESE",
+    "id": 7,
+    "saveHttp": 200,
+    "pins": 0,
+    "state": {
+      "Report": "TRANSLATION_REQUIRED",
+      "LockerId": "216",
+      "Locker": "DRAFT"
+    },
+    "suggest": 0,
+    "finalApprovalOffered": false,
+    "search": 0,
+    "detail": 404
+  },
+  "TC-40": {
+    "memoVisible": true,
+    "id": 8,
+    "state": {
+      "Report": "REJECTED",
+      "LockerId": "",
+      "Locker": ""
+    }
+  }
+}

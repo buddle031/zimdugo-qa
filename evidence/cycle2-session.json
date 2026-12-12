@@ -1,0 +1,22 @@
+{
+  "initial": {
+    "http": 200,
+    "code": "S200"
+  },
+  "expiredAccess": {
+    "http": 401,
+    "code": "AUTH-401-1"
+  },
+  "recovered": {
+    "http": 200,
+    "code": "S200"
+  },
+  "fullyExpired": {
+    "http": 400,
+    "code": "AUTH-400-2"
+  },
+  "protectedAfterExpiry": {
+    "http": 401,
+    "code": "AUTH-401-1"
+  }
+}

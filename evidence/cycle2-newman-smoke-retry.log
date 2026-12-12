@@ -1,0 +1,71 @@
+newman
+
+짐두고 QA · 검색 경계와 보관함 상세
+
+→ TC-03 — keyword omitted
+  GET http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97 [400 Bad Request, 770B, 26ms]
+  √  HTTP 400
+
+→ TC-03 — whitespace
+  GET http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=%20 [400 Bad Request, 798B, 11ms]
+  √  HTTP 400
+
+→ TC-03 — 99 characters
+  GET http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx [200 OK, 626B, 31ms]
+  √  HTTP 200
+
+→ TC-03 — 100 characters
+  GET http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx [200 OK, 626B, 24ms]
+  √  HTTP 200
+
+→ TC-03 — 101 characters
+  GET http://127.0.0.1:18149/api/v1/lockers/suggest?lat=37.55&lng=126.97&keyword=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx [400 Bad Request, 916B, 8ms]
+  √  HTTP 400
+
+→ Search — no matching fixture
+  GET http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=qa_no_match_8149 [200 OK, 627B, 43ms]
+  √  HTTP 200
+  √  The result is empty
+
+→ Search — public fixture indexed
+  GET http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=QA%20Orchid%20Locker [200 OK, 978B, 44ms]
+  √  HTTP 200
+  √  Only the public fixture matches
+
+→ Search — draft fixture hidden
+  GET http://127.0.0.1:18149/api/v1/lockers/search?lat=37.55&lng=126.97&keyword=QA%20Violet%20Locker [200 OK, 627B, 46ms]
+  √  HTTP 200
+  √  The draft fixture does not appear
+
+→ Detail — public fixture matches DB
+  GET http://127.0.0.1:18149/api/v1/lockers/1?lat=37.55&lng=126.97 [200 OK, 1.06kB, 23ms]
+  √  HTTP 200
+  √  The public fixture identity matches
+
+→ Detail — draft fixture hidden
+  GET http://127.0.0.1:18149/api/v1/lockers/2?lat=37.55&lng=126.97 [404 Not Found, 716B, 11ms]
+  √  HTTP 404
+
+→ Detail — absent fixture
+  GET http://127.0.0.1:18149/api/v1/lockers/999999999?lat=37.55&lng=126.97 [404 Not Found, 724B, 10ms]
+  √  HTTP 404
+
+┌─────────────────────────┬──────────────────┬──────────────────┐
+│                         │         executed │           failed │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              iterations │                1 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│                requests │               11 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│            test-scripts │               11 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│      prerequest-scripts │                0 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              assertions │               15 │                0 │
+├─────────────────────────┴──────────────────┴──────────────────┤
+│ total run duration: 485ms                                     │
+├───────────────────────────────────────────────────────────────┤
+│ total data received: 2.81kB (approx)                          │
+├───────────────────────────────────────────────────────────────┤
+│ average response time: 25ms [min: 8ms, max: 46ms, s.d.: 13ms] │
+└───────────────────────────────────────────────────────────────┘

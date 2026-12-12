@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Seoul",
+  "executor": "Codex",
+  "environment": "Windows loopback; isolated existing fixtures and rebuilt search index",
+  "frontend": "4b612825568365ae889aff80c87b2b6223dc5ab3",
+  "backend": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+  "playwright": {
+    "version": "1.62.1",
+    "edge": "158.0.4370.61",
+    "passed": 1,
+    "failed": 0,
+    "startTime": "2026-12-12T05:59:43.032Z",
+    "durationMs": 32120.792999999998
+  },
+  "newman": {
+    "version": "6.2.3",
+    "smoke": {
+      "requests": {
+        "total": 11,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 15,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "contracts": {
+      "requests": {
+        "total": 6,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 7,
+        "pending": 0,
+        "failed": 0
+      }
+    }
+  },
+  "api": {
+    "favorites": {
+      "lockerId": 3,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "matchingItemsAfterEachPost": 1,
+      "dbRowsAfterEachPost": 1,
+      "dbRowsAfterDelete": 0,
+      "before": 1,
+      "afterDelete": 1
+    },
+    "vote": [
+      {
+        "voteType": "CORRECT",
+        "accurate": true,
+        "inaccurate": false,
+        "correctDelta": 1,
+        "incorrectDelta": 0
+      },
+      {
+        "voteType": "INCORRECT",
+        "accurate": false,
+        "inaccurate": true,
+        "correctDelta": 0,
+        "incorrectDelta": 1
+      },
+      {
+        "voteType": "INCORRECT",
+        "accurate": false,
+        "inaccurate": false,
+        "correctDelta": 0,
+        "incorrectDelta": 0
+      }
+    ],
+    "contracts": {
+      "signedOut": 401,
+      "signedIn": 200,
+      "noAdminSession": 302,
+      "invalidVote": 400
+    }
+  },
+  "admin": {
+    "TC-31": {
+      "before": "1|PENDING",
+      "after": "1|RESOLVED",
+      "adminList": true,
+      "id": 3
+    },
+    "TC-39": {
+      "pins": 0,
+      "state": {
+        "Report": "TRANSLATION_REQUIRED",
+        "LockerId": "218",
+        "Locker": "DRAFT"
+      },
+      "missing": "TRADITIONAL_CHINESE",
+      "id": 10,
+      "suggest": 0,
+      "finalApprovalOffered": false,
+      "saveHttp": 200,
+      "detail": 404,
+      "search": 0
+    },
+    "TC-40": {
+      "memoVisible": true,
+      "state": {
+        "Report": "REJECTED",
+        "LockerId": "",
+        "Locker": ""
+      },
+      "id": 11
+    }
+  },
+  "publication": {
+    "ReportId": 12,
+    "Before": [
+      {
+        "State": {
+          "Report": "SUBMITTED",
+          "LockerId": "",
+          "Locker": ""
+        },
+        "ItemCounts": {
+          "Search": 0,
+          "Pins": 0,
+          "Suggest": 0
+        },
+        "DetailHttp": null
+      },
+      {
+        "State": {
+          "Report": "TRANSLATION_REQUIRED",
+          "LockerId": "219",
+          "Locker": "DRAFT"
+        },
+        "ItemCounts": {
+          "Search": 0,
+          "Pins": 0,
+          "Suggest": 0
+        },
+        "DetailHttp": 404
+      },
+      {
+        "State": {
+          "Report": "READY_FOR_APPROVAL",
+          "LockerId": "219",
+          "Locker": "DRAFT"
+        },
+        "ItemCounts": {
+          "Search": 0,
+          "Pins": 0,
+          "Suggest": 0
+        },
+        "DetailHttp": 404
+      }
+    ],
+    "Approved": {
+      "Report": "APPROVED",
+      "LockerId": "219",
+      "Locker": "ACTIVE"
+    },
+    "FirstObserved": {
+      "Search": {
+        "LockerId": 219,
+        "Http": 200,
+        "ObservedMs": 139
+      },
+      "Pins": {
+        "LockerId": 219,
+        "Http": 200,
+        "ObservedMs": 155
+      },
+      "Suggest": {
+        "LockerId": 219,
+        "Http": 200,
+        "ObservedMs": 170
+      },
+      "Detail": {
+        "LockerId": 219,
+        "Http": 200,
+        "ObservedMs": 183
+      }
+    }
+  },
+  "session": {
+    "initial": {
+      "http": 200,
+      "code": "S200"
+    },
+    "expiredAccess": {
+      "http": 401,
+      "code": "AUTH-401-1"
+    },
+    "recovered": {
+      "http": 200,
+      "code": "S200"
+    },
+    "fullyExpired": {
+      "http": 400,
+      "code": "AUTH-400-2"
+    },
+    "protectedAfterExpiry": {
+      "http": 401,
+      "code": "AUTH-401-1"
+    }
+  },
+  "search": {
+    "status": "Blocked",
+    "exitCode": 2,
+    "reason": "Editable search input not reached; development map configuration unavailable"
+  }
+}

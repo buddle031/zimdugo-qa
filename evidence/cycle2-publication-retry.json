@@ -1,0 +1,71 @@
+{
+  "ReportId": 9,
+  "Before": [
+    {
+      "State": {
+        "Report": "SUBMITTED",
+        "LockerId": "",
+        "Locker": ""
+      },
+      "ItemCounts": {
+        "Search": 0,
+        "Pins": 0,
+        "Suggest": 0
+      },
+      "DetailHttp": null
+    },
+    {
+      "State": {
+        "Report": "TRANSLATION_REQUIRED",
+        "LockerId": "217",
+        "Locker": "DRAFT"
+      },
+      "ItemCounts": {
+        "Search": 0,
+        "Pins": 0,
+        "Suggest": 0
+      },
+      "DetailHttp": 404
+    },
+    {
+      "State": {
+        "Report": "READY_FOR_APPROVAL",
+        "LockerId": "217",
+        "Locker": "DRAFT"
+      },
+      "ItemCounts": {
+        "Search": 0,
+        "Pins": 0,
+        "Suggest": 0
+      },
+      "DetailHttp": 404
+    }
+  ],
+  "Approved": {
+    "Report": "APPROVED",
+    "LockerId": "217",
+    "Locker": "ACTIVE"
+  },
+  "FirstObserved": {
+    "Search": {
+      "LockerId": 217,
+      "Http": 200,
+      "ObservedMs": 835
+    },
+    "Pins": {
+      "LockerId": 217,
+      "Http": 200,
+      "ObservedMs": 870
+    },
+    "Suggest": {
+      "LockerId": 217,
+      "Http": 200,
+      "ObservedMs": 906
+    },
+    "Detail": {
+      "LockerId": 217,
+      "Http": 200,
+      "ObservedMs": 942
+    }
+  }
+}

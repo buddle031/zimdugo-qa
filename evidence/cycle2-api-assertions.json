@@ -1,0 +1,44 @@
+{
+  "TC-27/28": {
+    "lockerId": 3,
+    "statuses": [
+      200,
+      200,
+      200
+    ],
+    "matchingItemsAfterEachPost": 1,
+    "dbRowsAfterEachPost": 1,
+    "dbRowsAfterDelete": 0,
+    "before": 1,
+    "afterDelete": 1
+  },
+  "TC-29 API": [
+    {
+      "voteType": "CORRECT",
+      "accurate": true,
+      "inaccurate": false,
+      "correctDelta": 1,
+      "incorrectDelta": 0
+    },
+    {
+      "voteType": "INCORRECT",
+      "accurate": false,
+      "inaccurate": true,
+      "correctDelta": 0,
+      "incorrectDelta": 1
+    },
+    {
+      "voteType": "INCORRECT",
+      "accurate": false,
+      "inaccurate": false,
+      "correctDelta": 0,
+      "incorrectDelta": 0
+    }
+  ],
+  "Local access and input checks": {
+    "signedOut": 401,
+    "signedIn": 200,
+    "noAdminSession": 302,
+    "invalidVote": 400
+  }
+}

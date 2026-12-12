@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 account-switch.spec.mjs:133:1 › TC-19 — 같은 브라우저의 A 로그아웃 후 B에 A 즐겨찾기와 제보가 남지 않는다 (41.0s)
+
+  1 passed (43.7s)
