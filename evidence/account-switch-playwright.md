@@ -1,6 +1,6 @@
 # TC-19 브라우저 계정 전환
 
-- RUN-021 · 2026-12-12 KST · Codex 실행
+- RUN-021 · 2026-12-12 KST · Playwright UI 자동화
 - 프런트엔드 `4b61282` · 백엔드 `bc55261` · Playwright 1.62.1 · Edge 모바일 뷰포트
 - 격리 데이터베이스 · 가상 OAuth 제공자 · 짐두고 실제 세션, UI, API 사용
 

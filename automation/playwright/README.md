@@ -218,7 +218,7 @@ Windows에서 설치된 Edge로 재실행 시 Playwright 실행 전에 `$env:ZIM
 | 제품 통합 | 격리 백엔드·DB에서 같은 Newman 컬렉션 6요청·7단언 통과. 실제 계정 전환 UI는 위 TC-19 절차 | 제품 소스 접근·반입 권한이 확인되기 전까지 로컬 실행 |
 | QA-001 결함 재현 | `qa001.config.mjs` 별도 실행. 알려진 제품 문제의 실패 판정 유지 | 정상 스모크에서 실행 제외 |
 
-PR과 `main` 푸시 시 합성 API와 브라우저 검증을 별도 Job으로 실행. 외부 API 인증정보 미사용. GitHub-hosted 실행에서 Newman 6요청·7단언 및 Playwright 2건 통과. Artifact 2개 생성 및 리포트 확인. [Actions 실행 결과](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900) · [Newman Artifact](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900/artifacts/16661122838) · [Playwright Artifact](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900/artifacts/16661422122)
+PR과 `main` 푸시 시 합성 API와 브라우저 검증을 별도 Job으로 실행. 외부 API 인증정보 미사용. GitHub-hosted 실행에서 Newman 6요청·7단언 및 Playwright 2건 통과, 실패 0건. Artifact 2개 생성 및 리포트 확인. 제품 전체 통합 CI 미구현. [Actions 실행 결과](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900) · [Newman Artifact](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900/artifacts/16661122838) · [Playwright Artifact](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900/artifacts/16661422122)
 
 로컬 실패 제어 실험에서 종료 코드 1, 실패 리포트, 브라우저 스크린샷 및 trace 생성 확인. [로컬 실행 결과](../../evidence/follow-up-results.json)
 

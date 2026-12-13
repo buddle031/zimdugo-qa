@@ -1,6 +1,6 @@
 # 계정·제보 및 공개 조회 검증
 
-2026-12-12 KST · Codex 실행 · 격리 백엔드 `bc55261`, 프런트엔드 기존 테스트 `4b61282` · PostGIS, Redis, Elasticsearch · 합성 계정과 가상 데이터
+2026-12-12 KST · API·DB 통합 테스트 · 격리 백엔드 `bc55261`, 프런트엔드 기존 테스트 `4b61282` · PostGIS, Redis, Elasticsearch · 합성 계정과 가상 데이터
 
 ## 실행 결과
 

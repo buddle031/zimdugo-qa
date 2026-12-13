@@ -16,7 +16,7 @@
 | ---: | ---: | ---: | ---: |
 | 50 | **36/50 (72%)** | **9/11** | **26/33** |
 
-**Pass 35 · Fail 1 · Blocked 8 · Not Run 4 · Inconclusive 2**. 판정 완료는 Pass와 Fail의 합계. 요구사항 설계 연결 33/33, 실행 근거는 Pass 또는 Fail이 연결된 요구사항 기준. [최종 보고서](docs/final-test-report.md#4차-최종-검수) · [잔여 위험](docs/final-test-report.md#잔여-범위와-위험)
+**Pass 35 · Fail 1 · Blocked 8 · Not Run 4 · Inconclusive 2**. 판정 완료는 Pass와 Fail의 합계. 실행 이력 73행 · 자동화 경로 연결 20개 TC · 요구사항 설계 연결 33/33. 실행 근거는 Pass 또는 Fail이 연결된 요구사항 기준. [최종 보고서](docs/final-test-report.md#4차-최종-검수) · [잔여 위험](docs/final-test-report.md#잔여-범위와-위험)
 
 ## 대표 검증 사례
 
@@ -30,7 +30,7 @@
 ## 자동화와 CI
 
 - **제품 통합** · 격리 로컬에서 Newman 6요청·7단언, Playwright 계정 전환 1건 통과.
-- **합성 스모크 CI** · GitHub-hosted 실행 성공. Newman 6요청·7단언 및 Playwright 가상 OAuth 2건 통과, Artifact 2개 생성. [Actions 실행 결과](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900)
+- **합성 스모크 CI** · GitHub-hosted 실행 성공. Newman 6요청·7단언 및 Playwright 가상 OAuth 2건 통과, 실패 0건, Artifact 2개 생성. 제품 통합 CI 미구현. [Actions 실행 결과](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900)
 - **결함 재현** · QA-001 별도 실행. QA-002 재현과 수정 전후 비교에서 제품 응답과 DB 정합성 별도 판정. [실행 증거](evidence/follow-up-results.json) · [워크플로](.github/workflows/qa-smoke.yml)
 
 ## 재현 방법

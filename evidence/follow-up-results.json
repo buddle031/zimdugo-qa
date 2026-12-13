@@ -1,6 +1,5 @@
 {
   "runDateKst": "2026-12-13",
-  "executor": "Codex",
   "qa002": {
     "scope": "actual local product backend and PostgreSQL; synthetic OAuth",
     "runs": [
@@ -254,8 +253,6 @@
     },
     "phase1CandidateValidation": {
       "runDateKst": "2026-12-13",
-      "executor": "Codex",
-      "candidateBranch": "codex/qa002-duplicate-place-feedback",
       "status": "Locally verified; actual product defect remains Open",
       "candidateCommitted": false,
       "policyChanged": false,
@@ -842,8 +839,18 @@
   },
   "phase2ContinuousTesting": {
     "dateKst": "2026-12-13",
-    "executor": "Codex",
-    "githubHosted": "not run; push on hold",
+    "githubHostedAtLocalVerification": "not run at the time of local verification",
+    "githubHostedVerification": {
+      "runId": 49078747900,
+      "runUrl": "https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900",
+      "scope": "synthetic smoke; product integration CI not implemented",
+      "conclusion": "success",
+      "playwrightPassed": 2,
+      "newmanRequests": 6,
+      "newmanAssertions": 7,
+      "failures": 0,
+      "artifactCount": 2
+    },
     "patchReproducibility": {
       "sha256": "31f18ff0b16f871764e077a60750499742b1a75e877ea63affc5bd6b306ee497",
       "forwardApplyCheckOnBaseline": true,
@@ -902,7 +909,6 @@
   },
   "phase3EnvironmentReproduction": {
     "dateKst": "2026-12-13",
-    "executor": "Codex",
     "toolchain": {
       "powerShell": "7.7.0",
       "docker": "28.0.1",

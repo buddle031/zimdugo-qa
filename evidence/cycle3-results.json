@@ -2,7 +2,6 @@
   "environment": "Windows, Edge 158.0.4370.61, actual isolated local application, FE 4b61282, BE bc55261, PostgreSQL and Redis plus rebuilt Elasticsearch, simulated OAuth and synthetic image URLs",
   "observedDate": "2026-12-12",
   "timezone": "Asia/Seoul",
-  "executor": "Codex",
   "session": {
     "api": "local actual web port 3001 / API 18152 / TTL 10s and 30s",
     "trace": [

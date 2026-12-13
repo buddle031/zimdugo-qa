@@ -1,7 +1,6 @@
 {
   "date": "2026-12-12",
   "timezone": "Asia/Seoul",
-  "executor": "Codex",
   "environment": "Windows loopback; isolated existing fixtures and rebuilt search index",
   "frontend": "4b612825568365ae889aff80c87b2b6223dc5ab3",
   "backend": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",

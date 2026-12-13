@@ -1,6 +1,6 @@
 # 격리 환경 테스트 실행 기록
 
-- 2026-12-12 KST · Codex 실행
+- 2026-12-12 KST · Newman API 검증
 - 백엔드 `bc55261` · JDK 25 · PostGIS 16.4 / Redis 7 / Elasticsearch 9.2.6
 - 프런트엔드 `4b61282` · Node 24.24.0 · Vitest 4.1.12
 - PostgreSQL 가상 데이터. 저장·조회 대상은 로컬 QA 인스턴스
