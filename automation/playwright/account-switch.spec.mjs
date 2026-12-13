@@ -1,8 +1,8 @@
 import { expect, request, test } from '@playwright/test';
 
-const app = 'http://localhost:3000';
-const api = 'http://localhost:18149';
-const provider = 'http://localhost:18249';
+const app = 'http://localhost:' + (process.env.ZIMDUGO_QA_APP_PORT ?? '3000');
+const api = 'http://localhost:' + (process.env.ZIMDUGO_QA_BACKEND_PORT ?? '18149');
+const provider = 'http://localhost:' + (process.env.ZIMDUGO_QA_OAUTH_PORT ?? '18249');
 const accounts = {
   A: { email:'qa-switch-a@example.test', lockerId:1, locker:'QA Orchid Locker', report:'QA Switch Report A', detail:'QA detail for account A', reportCount:Number(process.env.ZIMDUGO_QA_EXPECT_A_REPORTS ?? 1) },
   B: { email:'qa-switch-b@example.test', lockerId:3, locker:'QA Birch Locker', report:'QA Switch Report B', detail:'QA detail for account B', reportCount:2 },

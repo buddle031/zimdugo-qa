@@ -1,0 +1,72 @@
+name: QA harness smoke
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-and-fixture-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: automation/playwright
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: automation/playwright/package-lock.json
+      - run: npm ci
+      - name: JavaScript and collection syntax
+        run: |
+          for file in *.mjs; do node --check "$file" || exit 1; done
+          node --input-type=module -e 'import fs from "node:fs"; for (const name of fs.readdirSync("../postman")) if (name.endsWith(".json")) JSON.parse(fs.readFileSync("../postman/" + name,"utf8").replace(/^\uFEFF/,""))'
+      - run: npx playwright install --with-deps chromium
+      - name: Synthetic OAuth provider smoke
+        shell: bash
+        run: |
+          mkdir -p test-results
+          npx playwright test --config=provider-smoke.config.mjs 2>&1 | tee test-results/provider-smoke.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-oauth-browser-report
+          path: |
+            automation/playwright/test-results/provider-smoke.xml
+            automation/playwright/test-results/provider-smoke.log
+            automation/playwright/test-results/provider-smoke-artifacts/
+          if-no-files-found: ignore
+          retention-days: 7
+
+  api-contract-fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: automation/playwright
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: automation/playwright/package-lock.json
+      - run: npm ci
+      - name: Newman against the synthetic API fixture
+        shell: bash
+        run: |
+          mkdir -p test-results/api-contract-fixture
+          node api-contract-smoke.mjs 2>&1 | tee test-results/api-contract-fixture/newman.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-api-contract-report
+          path: automation/playwright/test-results/api-contract-fixture/
+          if-no-files-found: ignore
+          retention-days: 7

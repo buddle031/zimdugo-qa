@@ -29,6 +29,58 @@ npm test
 
 [최종 확인 결과와 캡처](../../evidence/final-verification.md#계정-전환) · [처음 실행한 목록 테스트](../../evidence/account-switch-playwright.md)
 
+## 로컬 공통 실행기
+
+Windows PowerShell 7, QA용 Node.js 22 및 설치된 Edge 사용. 제품 모드에는 로컬 Docker, Java 25와 운영 설정을 복사하지 않은 백엔드 체크아웃이 필요하다. TC-19 UI를 실행할 때는 프런트엔드 체크아웃, Node.js 24 및 pnpm도 필요하다. 검증 버전은 백엔드 `bc55261`, 프런트엔드 `4b61282`, PowerShell 7.7.0, Docker 28.0.1, QA Node 22.17.1, 프런트엔드 Node 24.24.0. 제품 모드는 `postgis/postgis:16-3.4`, `redis:7-alpine`, `zimdugo-qa-elasticsearch:9.2.6` 이미지 사용. 마지막 이미지의 플러그인 목록은 제품 백엔드의 `docker/elasticsearch/Dockerfile` 확인.
+
+QA 저장소 루트에서 실행.
+
+**최초 설치** · npm 레지스트리에 연결할 수 있는 환경에서 잠금 파일 기준으로 설치
+
+```powershell
+npm.cmd --prefix automation/playwright ci --ignore-scripts --no-audit --no-fund
+```
+
+**캐시 기반 재설치** · 필요한 패키지가 모두 로컬 npm 캐시에 있는 경우
+
+```powershell
+npm.cmd --prefix automation/playwright ci --offline --ignore-scripts --no-audit --no-fund
+```
+
+**합성 스모크 실행** · 의존성이 설치돼 있으면 이 명령부터 실행
+
+```powershell
+pwsh -NoProfile -File ./automation/playwright/run-local-qa.ps1 -Mode Smoke
+```
+
+제품 소스 경로와 실행 파일은 별도로 전달한다. 아래 예시의 값은 테스트 전용 로컬 체크아웃과 도구 설치 경로로 교체.
+
+```powershell
+$runner = './automation/playwright/run-local-qa.ps1'
+$backend = '<로컬 백엔드 체크아웃>'
+$frontend = '<로컬 프런트엔드 체크아웃>'
+$candidate = '<별도 로컬 수정안 체크아웃>'
+$java = '<Java 25 실행 파일>'
+$frontendNode = '<Node.js 24 실행 파일>'
+
+# 제품 API · Newman 인증 및 입력 계약
+pwsh -NoProfile -File $runner -Mode ProductApi -BackendPath $backend -JavaExecutable $java -Offline
+
+# 제품 UI · TC-19 가상 계정 전환
+pwsh -NoProfile -File $runner -Mode ProductUi -BackendPath $backend -JavaExecutable $java -FrontendPath $frontend -FrontendNodeExecutable $frontendNode -Offline
+
+# QA-002 · 기존 결함 재현
+pwsh -NoProfile -File $runner -Mode Duplicate -BackendPath $backend -JavaExecutable $java -ExpectedDuplicateHttp 500 -Offline
+
+# QA-002 · 동일 픽스처로 원본과 로컬 수정안 비교
+pwsh -NoProfile -File $runner -Mode Compare -BackendPath $backend -CandidatePath $candidate -JavaExecutable $java -FixtureKey phase3-compare -Offline
+```
+
+- **준비.** `-Offline`은 준비된 Gradle/패키지 캐시를 사용하는 옵션. 스택의 DB와 컨테이너는 매번 새로 생성한다. UI는 빈 DB에 SQL 픽스처 적용 후 계정·제보 데이터를 정상 API로 준비하며, 프런트엔드를 새로 빌드한다.
+- **포트.** 제품 모드는 API 18169, 가상 OAuth 18269, PostGIS 15469, Redis 16409, Elasticsearch 19319. UI는 프런트엔드 18300 추가. 루프백 전용이며 실행들은 순차 실행한다. 앱·백엔드·가상 OAuth의 포트와 `VITE_API_BASE_URL`, `API_BASE_URL`은 실행기가 설정.
+- **결과.** 기본 위치는 `automation/playwright/test-results/<mode>-<id>/`. `-ResultDirectory`에는 비어 있는 경로 사용. Newman은 JSON·JUnit과 로그, 실제 UI는 Playwright JSON·로그 및 이미지를 기록하고 실패 때 스크린샷·trace를 보존한다. 제품 모드는 `run-summary.json`의 `completed`와 `cleanup`으로 종료·정리를 확인한다. `Compare`는 `baseline/`, `candidate/`, `comparison.json` 생성.
+- **제약.** 이 실행에는 실제 네이버 OAuth나 지도 키, 운영 데이터가 필요하지 않다. 실제 지도 UI·주소 선택·클라우드 저장소를 검증할 때는 별도 승인된 개발 환경 필요. QA-001은 아래 별도 재현 구성에서 실행. 수정안 소스와 원본 로그·trace는 로컬 보관.
+
 ## 2차 사이클 재현
 
 Windows PowerShell, JDK 25.0.2, Node 22.17.1 (QA), Node 24.24.0와 pnpm 11.24.0 (프런트엔드), Playwright 1.62.1, Newman 6.2.3. 대상 Git 커밋은 [2차 실행 증거](../../evidence/cycle-2.md) 참고.
@@ -121,3 +173,60 @@ node cycle3-session-browser.mjs
 ```
 
 [3차 실행 증거](../../evidence/cycle3-results.json)
+
+
+## 결함 후속 검증
+
+### QA-002 · 격리 제품과 DB
+
+Java 25, Node.js, Docker, QA용 Elasticsearch 이미지 `zimdugo-qa-elasticsearch:9.2.6`와 로컬 백엔드 체크아웃 사용. QA 레포 루트에서 실행.
+
+```powershell
+npm --prefix automation/playwright ci
+pwsh -File automation/playwright/run-qa002-local.ps1 -BackendPath "<제품 복제본>" -JavaExecutable "<Java 25 실행 파일>"
+```
+
+실행기는 전용 PostGIS·Redis·Elasticsearch와 가상 OAuth를 준비하고 관리자 로그인 화면이 준비될 때까지 대기한다. 합성 제보를 API로 생성해 DB를 대조하며 자체 생성한 프로세스와 컨테이너를 종료한다. 이미 Gradle 의존성이 캐시돼 있으면 `-Offline` 사용. 실행 JSON과 원본 로그는 무시된 `test-results/qa002-live/`에 저장. 현재 버전의 결함 재현을 확인하는 프로세스가 0으로 끝나도 HTTP 500의 제품 판정은 Fail.
+
+### QA-001 · 실제 프런트엔드와 합성 검색 API
+
+프런트엔드 기존 빌드를 31873에 프리뷰하고 SSR API를 닫힌 루프백 주소로 지정. 브라우저의 외부 요청 차단. 지도 SDK 미연동으로 검색 경로 변경을 같은 문서에서 제어한다. 테스트의 TC-08 기대 조건은 수정이 나올 때까지 실패한다.
+
+```shell
+cd automation/playwright
+npx playwright test --config=qa001.config.mjs
+```
+
+TC-08은 A 목록을 표시한 뒤 B 응답을 보류해 제목·목록·로딩을 비교. TC-09는 지연된 A와 B의 응답 및 취소를 구분. 실패 스크린샷, 대기 중 캡처, trace와 JSON은 `test-results/` 아래에 저장.
+
+### CI · 독립 합성 API 및 OAuth UI 스모크
+
+```sh
+cd automation/playwright
+npm ci
+node api-contract-smoke.mjs
+npx playwright install chromium
+npx playwright test --config=provider-smoke.config.mjs
+```
+
+Windows에서 설치된 Edge로 재실행 시 Playwright 실행 전에 `$env:ZIMDUGO_QA_BROWSER_CHANNEL='msedge'` 설정. 이번 로컬 사전 검증은 Edge에서 수행.
+
+| 구분 | 로컬 검증 | GitHub Actions 결과물 |
+| --- | --- | --- |
+| Newman 합성 API | 6요청·7단언 통과. 미인증 요약·즐겨찾기·제보 이력, 갱신 오류, 관리자 리다이렉트, 검색 입력 누락 | JSON, JUnit, 콘솔 로그 |
+| Playwright 합성 OAuth | 2건 통과. 가상 A/B 선택 화면, 지정 범위를 벗어난 콜백 거부 | JUnit·로그, 실패 스크린샷·trace |
+| 제품 통합 | 격리 백엔드·DB에서 같은 Newman 컬렉션 6요청·7단언 통과. 실제 계정 전환 UI는 위 TC-19 절차 | 제품 소스 접근·반입 권한이 확인되기 전까지 로컬 실행 |
+| QA-001 결함 재현 | `qa001.config.mjs` 별도 실행. 알려진 제품 문제의 실패 판정 유지 | 정상 스모크에서 실행 제외 |
+
+PR과 main 푸시 시 합성 API와 브라우저 검증을 별도 Job으로 실행. GitHub-hosted 실행은 푸시 보류 중. 외부 API 인증정보 미사용. 실패 제어 실험에서 종료 코드 1, 실패 리포트, 브라우저 스크린샷 및 trace 생성 확인. [실행 결과](../../evidence/follow-up-results.json)
+
+### QA-002 수정 전후 동일 입력 비교
+
+각 명령은 독립 스택을 생성하고 실행 후 정리한다. `-FixtureKey`를 같게 지정하면 두 빌드에 동일한 합성 입력을 사용할 수 있다. 결과 디렉터리는 서로 다르게 지정. `-RunNewman`을 추가하면 같은 격리 제품에서 인증 및 입력 계약을 검증하고 `newman/`에 JSON·JUnit 저장.
+
+```powershell
+pwsh -NoProfile -File ./automation/playwright/run-qa002-local.ps1 -BackendPath "<기준 제품 복제본>" -JavaExecutable "<Java 25 실행 파일>" -ExpectedDuplicateHttp 500 -FixtureKey phase1-compare -ResultDirectory ".qa-local/qa002-phase1-baseline" -Offline
+pwsh -NoProfile -File ./automation/playwright/run-qa002-local.ps1 -BackendPath "<수정안 실험 복제본>" -JavaExecutable "<Java 25 실행 파일>" -ExpectedDuplicateHttp 409 -FixtureKey phase1-compare -ResultDirectory ".qa-local/qa002-phase1-candidate" -Offline
+```
+
+`-Offline`은 Gradle 의존성이 캐시된 실행 기준. `result.json`에서 제품 응답과 DB 판정을 따로 확인한다. 기준 버전의 500 재현 확인과 수정안의 409 안내 확인은 서로 다른 기대 기준을 사용한다.

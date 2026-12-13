@@ -2,7 +2,14 @@ import { createHash, randomUUID } from 'node:crypto';
 import { createServer } from 'node:http';
 
 const client = 'qa-local-naver';
-const callback = 'http://localhost:18149/login/oauth2/code/naver';
+function localPort(name, fallback) {
+  const port = Number(process.env[name] ?? fallback);
+  if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error('Invalid local port: ' + name);
+  return port;
+}
+const providerPort = localPort('ZIMDUGO_QA_OAUTH_PORT', 18249);
+const backendPort = localPort('ZIMDUGO_QA_BACKEND_PORT', 18149);
+const callback = 'http://localhost:' + backendPort + '/login/oauth2/code/naver';
 const accounts = ['A', 'B'];
 const flows = new Map();
 const codes = new Map();
@@ -14,7 +21,7 @@ function json(response, status, data) {
 }
 
 createServer(async (request, response) => {
-  const url = new URL(request.url, 'http://localhost:18249');
+  const url = new URL(request.url, 'http://localhost:' + providerPort);
   const params = url.searchParams;
   if (request.method === 'GET' && url.pathname === '/authorize') {
     if (params.get('client_id') !== client || params.get('redirect_uri') !== callback
@@ -68,4 +75,4 @@ createServer(async (request, response) => {
   }
   if (request.method === 'GET' && url.pathname === '/health') return json(response, 200, { status:'up' });
   return json(response, 404, { error: 'not_found' });
-}).listen(18249, '127.0.0.1');
+}).listen(providerPort, '127.0.0.1');

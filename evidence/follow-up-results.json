@@ -1,0 +1,962 @@
+{
+  "runDateKst": "2026-12-13",
+  "executor": "Codex",
+  "qa002": {
+    "scope": "actual local product backend and PostgreSQL; synthetic OAuth",
+    "runs": [
+      {
+        "environment": "isolated product backend / PostGIS / synthetic OAuth",
+        "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+        "startedAt": "2026-12-12T17:00:59.000Z",
+        "related": [
+          "QA-002",
+          "TC-37",
+          "TC-39",
+          "TC-23"
+        ],
+        "duplicate": {
+          "http": 500,
+          "code": "COMMON-500",
+          "productVerdict": "Fail"
+        },
+        "database": {
+          "verdict": "Pass",
+          "before": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "lockerId": null,
+              "rowDigest": "a25cc0cce2ada4b577d3ad8cb77bc405"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "6bfdd86339eee314e23eb18629a79df7"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "lockerId": null,
+              "rowDigest": "a25cc0cce2ada4b577d3ad8cb77bc405"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "6bfdd86339eee314e23eb18629a79df7"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          }
+        },
+        "constraint": {
+          "sqlState23505": true,
+          "uniquePlaceName": true,
+          "sameSyntheticPlace": true
+        },
+        "normalControl": {
+          "http": 302,
+          "state": {
+            "report": {
+              "id": 2,
+              "status": "TRANSLATION_REQUIRED",
+              "lockerId": 2,
+              "rowDigest": "4d9de2526cd115819209277fcfef928e"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "6bfdd86339eee314e23eb18629a79df7"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          },
+          "draftPublicDetailHttp": 404
+        }
+      },
+      {
+        "environment": "isolated product backend / PostGIS / synthetic OAuth",
+        "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+        "startedAt": "2026-12-12T17:02:17.771Z",
+        "related": [
+          "QA-002",
+          "TC-37"
+        ],
+        "duplicate": {
+          "http": 500,
+          "code": "COMMON-500",
+          "productVerdict": "Fail"
+        },
+        "database": {
+          "verdict": "Pass",
+          "before": {
+            "report": {
+              "id": 4,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "64e0c6157ddddca896da3ec5825ef25c"
+            },
+            "referencePlace": {
+              "id": 4,
+              "rowDigest": "1d6cd16ba605cb1a05f3289a7674982d"
+            },
+            "places": 3,
+            "lockers": 3,
+            "details": 3,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 4,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "64e0c6157ddddca896da3ec5825ef25c"
+            },
+            "referencePlace": {
+              "id": 4,
+              "rowDigest": "1d6cd16ba605cb1a05f3289a7674982d"
+            },
+            "places": 3,
+            "lockers": 3,
+            "details": 3,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          }
+        },
+        "constraint": {
+          "tracePrefix": "3330b1f2",
+          "sqlState23505": true,
+          "uniquePlaceName": true,
+          "sameSyntheticPlace": true
+        },
+        "normalControl": {
+          "http": 302,
+          "state": {
+            "report": {
+              "id": 4,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 6,
+              "lockerId": 4,
+              "rowDigest": "92fe050e5812afe86561a3f59aaac691"
+            },
+            "referencePlace": {
+              "id": 4,
+              "rowDigest": "1d6cd16ba605cb1a05f3289a7674982d"
+            },
+            "places": 4,
+            "lockers": 4,
+            "details": 4,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          },
+          "draftPublicDetailHttp": 404
+        }
+      },
+      {
+        "environment": "isolated product backend / PostGIS / synthetic OAuth",
+        "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+        "startedAt": "2026-12-12T17:08:45.459Z",
+        "related": [
+          "QA-002",
+          "TC-37"
+        ],
+        "duplicate": {
+          "http": 500,
+          "code": "COMMON-500",
+          "productVerdict": "Fail"
+        },
+        "database": {
+          "verdict": "Pass",
+          "before": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "f576abe5420eef9d2220cd72a57fc47b"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "a61b18d9a224a0e0719c562eeaa28076"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "f576abe5420eef9d2220cd72a57fc47b"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "a61b18d9a224a0e0719c562eeaa28076"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          }
+        },
+        "constraint": {
+          "tracePrefix": "57e21f4b",
+          "sqlState23505": true,
+          "uniquePlaceName": true,
+          "sameSyntheticPlace": true
+        },
+        "normalControl": {
+          "http": 302,
+          "state": {
+            "report": {
+              "id": 2,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 3,
+              "lockerId": 2,
+              "rowDigest": "e4a0eed79fdc853bbba36aa4ca5ab445"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "a61b18d9a224a0e0719c562eeaa28076"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          },
+          "draftPublicDetailHttp": 404
+        }
+      }
+    ],
+    "cleanStackReplay": true,
+    "matchingLog": {
+      "tracePrefix": "57e21f4b",
+      "sqlState": "23505",
+      "constraint": "uk_places_name"
+    },
+    "phase1CandidateValidation": {
+      "runDateKst": "2026-12-13",
+      "executor": "Codex",
+      "candidateBranch": "codex/qa002-duplicate-place-feedback",
+      "status": "Locally verified; actual product defect remains Open",
+      "candidateCommitted": false,
+      "policyChanged": false,
+      "baseline": {
+        "environment": "isolated product backend / PostGIS / synthetic OAuth",
+        "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+        "backendPatchSha256": null,
+        "fixtureKey": "phase1-compare",
+        "expectedHttp": 500,
+        "startedAt": "2026-12-13T05:38:56.045Z",
+        "related": [
+          "QA-002",
+          "TC-37"
+        ],
+        "adminAuthorization": {
+          "guestPost": 302,
+          "guestRedirect": "/admin/login",
+          "ordinaryUserGet": 302,
+          "ordinaryRedirect": "/admin/login",
+          "databaseUnchanged": true
+        },
+        "duplicate": {
+          "http": 500,
+          "code": "COMMON-500",
+          "guidanceVisible": false,
+          "inputPreserved": false,
+          "productVerdict": "Fail"
+        },
+        "database": {
+          "verdict": "Pass",
+          "before": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "d216460c48f5beeaa36123e654ba497f"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "d216460c48f5beeaa36123e654ba497f"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          }
+        },
+        "constraint": {
+          "tracePrefix": "bdaa244c",
+          "sqlState23505": true,
+          "uniquePlaceName": true,
+          "sameSyntheticPlace": true
+        },
+        "normalControl": {
+          "http": 302,
+          "state": {
+            "report": {
+              "id": 2,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 3,
+              "lockerId": 2,
+              "rowDigest": "0efebdba23c05d5a5e9006773db24767"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          },
+          "beforePublication": {
+            "search": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "suggest": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "pins": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "detail": {
+              "http": 404
+            }
+          }
+        },
+        "repeatApproval": {
+          "http": 302,
+          "alreadyReviewedNotice": true,
+          "databaseUnchanged": true
+        },
+        "existingPlace": {
+          "http": 302,
+          "previousPlaceActive": true,
+          "before": {
+            "report": {
+              "id": 3,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "765e6a4431dc100ac8283921aa3c65af"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "680aed6b7d84d3a84c60c5d81ad300b0"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 3,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 1,
+              "lockerId": 4,
+              "rowDigest": "ffc66519782880cc3d9e278d8fbc57c5"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "680aed6b7d84d3a84c60c5d81ad300b0"
+            },
+            "places": 2,
+            "lockers": 3,
+            "details": 3,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          }
+        },
+        "verifiedLog": {
+          "tracePrefix": "bdaa244c",
+          "sqlState": "23505",
+          "constraint": "uk_places_name"
+        }
+      },
+      "candidate": {
+        "environment": "isolated product backend / PostGIS / synthetic OAuth",
+        "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+        "backendPatchSha256": "31f18ff0b16f871764e077a60750499742b1a75e877ea63affc5bd6b306ee497",
+        "fixtureKey": "phase1-compare",
+        "expectedHttp": 409,
+        "startedAt": "2026-12-13T05:37:59.238Z",
+        "related": [
+          "QA-002",
+          "TC-37"
+        ],
+        "adminAuthorization": {
+          "guestPost": 302,
+          "guestRedirect": "/admin/login",
+          "ordinaryUserGet": 302,
+          "ordinaryRedirect": "/admin/login",
+          "databaseUnchanged": true
+        },
+        "duplicate": {
+          "http": 409,
+          "code": null,
+          "guidanceVisible": true,
+          "inputPreserved": true,
+          "productVerdict": "Pass"
+        },
+        "database": {
+          "verdict": "Pass",
+          "before": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "362fdd49b256d341d1dd6c1c04ad9ab9"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 2,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "362fdd49b256d341d1dd6c1c04ad9ab9"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 1,
+            "lockers": 1,
+            "details": 1,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          }
+        },
+        "constraint": {
+          "tracePrefix": "913669e6",
+          "sqlState23505": true,
+          "uniquePlaceName": true,
+          "sameSyntheticPlace": true
+        },
+        "normalControl": {
+          "http": 302,
+          "state": {
+            "report": {
+              "id": 2,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 3,
+              "lockerId": 2,
+              "rowDigest": "bdd0175feafc1ab85f473439cc9b5d21"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "8a82c3228e3b2c9c61bda18bf06cab5d"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          },
+          "beforePublication": {
+            "search": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "suggest": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "pins": {
+              "http": 200,
+              "targetVisible": false,
+              "resultCount": 0
+            },
+            "detail": {
+              "http": 404
+            }
+          }
+        },
+        "repeatApproval": {
+          "http": 302,
+          "alreadyReviewedNotice": true,
+          "databaseUnchanged": true
+        },
+        "existingPlace": {
+          "http": 302,
+          "previousPlaceActive": true,
+          "before": {
+            "report": {
+              "id": 3,
+              "status": "SUBMITTED",
+              "placeId": null,
+              "lockerId": null,
+              "rowDigest": "d669a902c1230e1d14961ce24d4b8c39"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "680aed6b7d84d3a84c60c5d81ad300b0"
+            },
+            "places": 2,
+            "lockers": 2,
+            "details": 2,
+            "candidateLockers": 0,
+            "candidateDetails": 0
+          },
+          "after": {
+            "report": {
+              "id": 3,
+              "status": "TRANSLATION_REQUIRED",
+              "placeId": 1,
+              "lockerId": 4,
+              "rowDigest": "d438806a09ac73548ad6895124ae423c"
+            },
+            "referencePlace": {
+              "id": 1,
+              "rowDigest": "680aed6b7d84d3a84c60c5d81ad300b0"
+            },
+            "places": 2,
+            "lockers": 3,
+            "details": 3,
+            "candidateLockers": 1,
+            "candidateDetails": 1
+          }
+        },
+        "verifiedLog": {
+          "tracePrefix": "913669e6",
+          "sqlState": "23505",
+          "constraint": "uk_places_name"
+        }
+      }
+    }
+  },
+  "qa001": {
+    "scope": "local frontend build 4b61282; synthetic search API; map SDK unavailable",
+    "firstMismatchRun": [
+      {
+        "test": "TC-09 | late search response does not overwrite the latest list",
+        "runnerStatus": "passed",
+        "observations": {
+          "events": [
+            {
+              "event": "request",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "request",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "browser request failed",
+              "keyword": "QAAlpha",
+              "reason": "net::ERR_ABORTED"
+            },
+            {
+              "event": "request",
+              "keyword": "QABeta"
+            },
+            {
+              "event": "browser request failed",
+              "keyword": "QAAlpha",
+              "reason": "net::ERR_ABORTED"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QABeta"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QAAlpha"
+            }
+          ],
+          "loadingA": true,
+          "lateResponseDelivered": false,
+          "mapPinsChecked": false
+        },
+        "network-order": [
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "browser request failed",
+            "keyword": "QAAlpha",
+            "reason": "net::ERR_ABORTED"
+          },
+          {
+            "event": "request",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "browser request failed",
+            "keyword": "QAAlpha",
+            "reason": "net::ERR_ABORTED"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          }
+        ],
+        "localTraceSha256": "6199b1dbb773c7b8385a7351ec6d2dc7d9cb372b5726cfc229c75e2ac23438c4"
+      },
+      {
+        "test": "TC-08 | distinguishes a pending search from its previous results",
+        "runnerStatus": "failed",
+        "pending-search": {
+          "betaTitleVisible": true,
+          "previousResultVisible": true,
+          "loadingVisible": false
+        },
+        "network-order": [
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QABeta"
+          }
+        ],
+        "localTraceSha256": "d3a8e6271e1f1711e7042c0e0a8d89e77fb69525eb5216fe2428bd2ab1643ca1"
+      }
+    ],
+    "repeatWithPendingScreenshot": [
+      {
+        "test": "TC-09 | late search response does not overwrite the latest list",
+        "runnerStatus": "passed",
+        "observations": {
+          "events": [
+            {
+              "event": "request",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "request",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "browser request failed",
+              "keyword": "QAAlpha",
+              "reason": "net::ERR_ABORTED"
+            },
+            {
+              "event": "request",
+              "keyword": "QABeta"
+            },
+            {
+              "event": "browser request failed",
+              "keyword": "QAAlpha",
+              "reason": "net::ERR_ABORTED"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QABeta"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QAAlpha"
+            },
+            {
+              "event": "response sent",
+              "keyword": "QAAlpha"
+            }
+          ],
+          "loadingA": true,
+          "lateResponseDelivered": false,
+          "mapPinsChecked": false
+        },
+        "network-order": [
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "browser request failed",
+            "keyword": "QAAlpha",
+            "reason": "net::ERR_ABORTED"
+          },
+          {
+            "event": "request",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "browser request failed",
+            "keyword": "QAAlpha",
+            "reason": "net::ERR_ABORTED"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          }
+        ],
+        "localTraceSha256": "6199b1dbb773c7b8385a7351ec6d2dc7d9cb372b5726cfc229c75e2ac23438c4"
+      },
+      {
+        "test": "TC-08 | distinguishes a pending search from its previous results",
+        "runnerStatus": "failed",
+        "pending-search": {
+          "betaTitleVisible": true,
+          "previousResultVisible": true,
+          "loadingVisible": false
+        },
+        "network-order": [
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QAAlpha"
+          },
+          {
+            "event": "request",
+            "keyword": "QABeta"
+          },
+          {
+            "event": "response sent",
+            "keyword": "QABeta"
+          }
+        ],
+        "duringPendingScreenshotSha256": "374bfb853c2c923940f34e8deed79b40a29de3deed8e9f665da6e48dfe6bdd9a",
+        "localTraceSha256": "d3a8e6271e1f1711e7042c0e0a8d89e77fb69525eb5216fe2428bd2ab1643ca1"
+      }
+    ]
+  },
+  "harnessCI": {
+    "scope": "synthetic OAuth provider only",
+    "localTests": 2,
+    "localFailed": 0,
+    "githubHostedRun": "not run"
+  },
+  "releaseMetricImpact": {
+    "TC-08": "Fail retained",
+    "TC-09": "Blocked retained",
+    "TC-37": "existing verdict retained; separate defect and data-integrity observations"
+  },
+  "phase2ContinuousTesting": {
+    "dateKst": "2026-12-13",
+    "executor": "Codex",
+    "githubHosted": "not run; push on hold",
+    "patchReproducibility": {
+      "sha256": "31f18ff0b16f871764e077a60750499742b1a75e877ea63affc5bd6b306ee497",
+      "forwardApplyCheckOnBaseline": true,
+      "reverseApplyCheckOnExperiment": true,
+      "localOnly": true
+    },
+    "syntheticApiSmoke": {
+      "requests": 6,
+      "assertions": 7,
+      "failedAssertions": 0,
+      "formats": [
+        "JSON",
+        "JUnit"
+      ]
+    },
+    "syntheticOAuthBrowserSmoke": {
+      "tests": 2,
+      "failedTests": 0,
+      "browser": "Edge",
+      "format": "JUnit"
+    },
+    "isolatedProductApi": {
+      "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+      "cleanStackRemoved": true,
+      "requests": 6,
+      "assertions": 7,
+      "failedAssertions": 0,
+      "formats": [
+        "JSON",
+        "JUnit"
+      ]
+    },
+    "localFailureControl": {
+      "purpose": "Synthetic assertion mutations in a disposable copy; suite sources preserved",
+      "api": {
+        "exitCode": 1,
+        "requests": 6,
+        "assertions": 7,
+        "failedAssertions": 1,
+        "formats": [
+          "JSON",
+          "JUnit"
+        ]
+      },
+      "ui": {
+        "exitCode": 1,
+        "tests": 2,
+        "failedTests": 1,
+        "browser": "Edge",
+        "format": "JUnit",
+        "screenshotSha256": "79d893379f7339fb0de3859e57afa1099f4eda173e188206eeadf72d3e430577",
+        "traceSha256": "3e428251bc27c9a9ead8fbb2d840b2d5405d5a4d44bd270d7167dd36add67a52"
+      }
+    },
+    "productVerdictImpact": "No changes to the 50-case baseline"
+  },
+  "phase3EnvironmentReproduction": {
+    "dateKst": "2026-12-13",
+    "executor": "Codex",
+    "toolchain": {
+      "powerShell": "7.7.0",
+      "docker": "28.0.1",
+      "qaNode": "22.17.1",
+      "frontendNode": "24.24.0",
+      "javaMajor": 25
+    },
+    "syntheticSmoke": {
+      "api": {
+        "requests": 6,
+        "assertions": 7,
+        "failed": 0
+      },
+      "playwright": {
+        "passed": 2,
+        "failed": 0
+      },
+      "productSourcesRequired": false
+    },
+    "productApi": {
+      "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+      "newman": {
+        "requests": 6,
+        "assertions": 7,
+        "failed": 0
+      },
+      "cleanup": true
+    },
+    "productUi": {
+      "frontendRevision": "4b612825568365ae889aff80c87b2b6223dc5ab3",
+      "backendRevision": "bc552614d6252cc29b7f4bdfe7ffe45b9f780ce4",
+      "case": "TC-19",
+      "passed": 1,
+      "failed": 0,
+      "freshRunsPassed": 2,
+      "fixtureLogsSaved": true,
+      "cleanup": true
+    },
+    "duplicateComparison": {
+      "fixtureKey": "phase3-compare",
+      "baselineHttp": 500,
+      "candidateHttp": 409,
+      "databaseIntegrity": "Pass in both stacks",
+      "bothStacksCleaned": true
+    },
+    "controlledFailure": {
+      "actualHttp": 500,
+      "expectedHttp": 409,
+      "exitCode": 1,
+      "resultJsonAndLogsPreserved": true,
+      "completed": false,
+      "cleanup": true
+    },
+    "remainingScope": "Real OAuth, map and address picker, cloud storage, hosted GitHub Actions; cached dependencies and images reused",
+    "productVerdictsChanged": false
+  }
+}
