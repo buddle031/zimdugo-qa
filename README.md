@@ -30,7 +30,7 @@
 ## 자동화와 CI
 
 - **제품 통합** · 격리 로컬에서 Newman 6요청·7단언, Playwright 계정 전환 1건 통과.
-- **합성 스모크** · Newman 6요청·7단언, Playwright 가상 OAuth 2건 통과. PR·`main` 스모크 워크플로 구성, **GitHub-hosted 실행 대기**.
+- **합성 스모크 CI** · GitHub-hosted 실행 성공. Newman 6요청·7단언 및 Playwright 가상 OAuth 2건 통과, Artifact 2개 생성. [Actions 실행 결과](https://github.com/buddle031/zimdugo-qa/actions/runs/49078747900)
 - **결함 재현** · QA-001 별도 실행. QA-002 재현과 수정 전후 비교에서 제품 응답과 DB 정합성 별도 판정. [실행 증거](evidence/follow-up-results.json) · [워크플로](.github/workflows/qa-smoke.yml)
 
 ## 재현 방법
